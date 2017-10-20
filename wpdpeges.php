@@ -3,7 +3,7 @@
  * Plugin Name: WP DPE-GES
  * Plugin URI: https://wordpress.org/plugins/wp-dpe-ges/
  * Description: Afficher les étiquettes DPE et GES d'un bien immobilier.
- * Version: 1.0
+ * Version: 1.1
  * Author: Happy Wordpress
  * Author URI: http://happy-wordpress.fr
  * License:      GPLv2

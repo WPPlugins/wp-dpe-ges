@@ -101,11 +101,11 @@ function wpdpeges_html_ges( $atts ){
                 <div class="emission-legend"><span><?php _e('Low GHG emissions', 'wpdpeges'); ?></span> <span><abbr title="<?php _e('Quantity of greenhouse gas emissions', 'wpdpeges'); ?>"><?php _e('KgeqCO2 / m².year', 'wpdpeges'); ?></abbr></span></div>
                 <div class="emission-diagram">
                     <div class="emission-line line-a"><span class="emission-value"><?php _e('≤ 5', 'wpdpeges'); ?></span><span class="emission-letter letter-a">A</span></div>
-                    <div class="emission-line line-b"><span class="emission-value"><?php _e('6 à 10', 'wpdpeges'); ?></span><span class="emission-letter letter-b">B</span></div>
-                    <div class="emission-line line-c"><span class="emission-value"><?php _e('11 à 20', 'wpdpeges'); ?></span><span class="emission-letter letter-c">C</span></div>
-                    <div class="emission-line line-d"><span class="emission-value"><?php _e('21 à 35', 'wpdpeges'); ?></span><span class="emission-letter letter-d">D</span></div>
-                    <div class="emission-line line-e"><span class="emission-value"><?php _e('36 à 55', 'wpdpeges'); ?></span><span class="emission-letter letter-e">E</span></div>
-                    <div class="emission-line line-f"><span class="emission-value"><?php _e('56 à 80', 'wpdpeges'); ?></span><span class="emission-letter letter-f">F</span></div>
+                    <div class="emission-line line-b"><span class="emission-value"><?php _e('6 to 10', 'wpdpeges'); ?></span><span class="emission-letter letter-b">B</span></div>
+                    <div class="emission-line line-c"><span class="emission-value"><?php _e('11 to 20', 'wpdpeges'); ?></span><span class="emission-letter letter-c">C</span></div>
+                    <div class="emission-line line-d"><span class="emission-value"><?php _e('21 to 35', 'wpdpeges'); ?></span><span class="emission-letter letter-d">D</span></div>
+                    <div class="emission-line line-e"><span class="emission-value"><?php _e('36 to 55', 'wpdpeges'); ?></span><span class="emission-letter letter-e">E</span></div>
+                    <div class="emission-line line-f"><span class="emission-value"><?php _e('56 to 80', 'wpdpeges'); ?></span><span class="emission-letter letter-f">F</span></div>
                     <div class="emission-line line-g"><span class="emission-value"><?php _e('&gt; 80', 'wpdpeges'); ?></span><span class="emission-letter letter-g">G</span></div>
                 </div>
                 <div class="emission-scale">

@@ -1,0 +1,135 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WP DPE-GES\n"
+"POT-Creation-Date: 2017-10-19 15:03+0200\n"
+"PO-Revision-Date: 2017-10-19 15:08+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Poedit 2.0.4\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;"
+"_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#: inc/shortcode.php:37 inc/shortcode.php:39
+msgid "Energy performance diagnostic"
+msgstr "Diagnostic de Performance Energetique"
+
+#: inc/shortcode.php:41
+msgid "Efficient housing"
+msgstr "Logement économe"
+
+#: inc/shortcode.php:41 inc/shortcode.php:53
+msgid "Primary Energy Unit"
+msgstr "Unité de l'énergie primaire"
+
+#: inc/shortcode.php:41 inc/shortcode.php:53
+msgid "KWhep / m².year"
+msgstr "KWhEP / m².an"
+
+#: inc/shortcode.php:43
+msgid "≤ 50"
+msgstr "≤ 50"
+
+#: inc/shortcode.php:44
+msgid "51 to 90"
+msgstr "51 à 90"
+
+#: inc/shortcode.php:45
+msgid "91 to 150"
+msgstr "91 à 150"
+
+#: inc/shortcode.php:46
+msgid "151 to 230"
+msgstr "151 à 230"
+
+#: inc/shortcode.php:47
+msgid "231 to 330"
+msgstr "231 à 330"
+
+#: inc/shortcode.php:48
+msgid "331 to 450"
+msgstr "331 à 450"
+
+#: inc/shortcode.php:49
+msgid "&gt; 450"
+msgstr "> 450"
+
+#: inc/shortcode.php:56
+msgid "High energy housing"
+msgstr "Logement énergivore"
+
+#: inc/shortcode.php:97 inc/shortcode.php:99
+msgid "Emission of greenhouse gases"
+msgstr "Emission de Gaz à Effet de Serre"
+
+#: inc/shortcode.php:101
+msgid "Low GHG emissions"
+msgstr "Faible émission de GES"
+
+#: inc/shortcode.php:101 inc/shortcode.php:114
+msgid "Quantity of greenhouse gas emissions"
+msgstr "Quantité d'émissions de gaz à effet de serre"
+
+#: inc/shortcode.php:101 inc/shortcode.php:114
+msgid "KgeqCO2 / m².year"
+msgstr "kgéqCO2/m².an"
+
+#: inc/shortcode.php:103
+msgid "≤ 5"
+msgstr "≤ 5"
+
+#: inc/shortcode.php:104
+msgid "6 to 10"
+msgstr "6 à 10"
+
+#: inc/shortcode.php:105
+msgid "11 to 20"
+msgstr "11 à 20"
+
+#: inc/shortcode.php:106
+msgid "21 to 35"
+msgstr "21 à 35"
+
+#: inc/shortcode.php:107
+msgid "36 to 55"
+msgstr "36 à 55"
+
+#: inc/shortcode.php:108
+msgid "56 to 80"
+msgstr "56 à 80"
+
+#: inc/shortcode.php:109
+msgid "&gt; 80"
+msgstr "&gt; 80"
+
+#: inc/shortcode.php:118
+msgid "High GHG emissions"
+msgstr "Forte émission de GES"
+
+#: inc/tiny-mce-locale.php:10
+msgid "Enter the DPE value"
+msgstr "Saisir la valeur DPE"
+
+#: inc/tiny-mce-locale.php:11
+msgid "Enter the GES value"
+msgstr "Saisir la valeur GES"
+
+#: inc/tiny-mce-locale.php:12 inc/tiny-mce-locale.php:13
+msgid "The value is invalid. It should be > 0."
+msgstr "Valeur non valide. Elle doit être > 0."
+
+#: inc/tiny-mce-locale.php:14
+msgid "Insert DPE Shortcode"
+msgstr "Insérer le shortcode DPE"
+
+#: inc/tiny-mce-locale.php:15
+msgid "Insert GES Shortcode"
+msgstr "Insérer me shortcode GES"
