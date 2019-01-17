@@ -3,8 +3,8 @@ Contributors: sebastienrenaudeau
 Donate link: http://happy-wordpress.fr/donate/
 Tags: dpe, ges, immobilier, diagnostic, performance, energétique, émissions gaz effet de serre
 Requires at least: 4.6
-Tested up to: 4.8.2
-Stable tag: 1.1
+Tested up to: 5.0.3
+Stable tag: 1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,6 +16,8 @@ Ajoutez en toute décontraction le rapport énergétique DPE et GES d'un bien im
 
 Le résultat est entièrement généré en html/css, aucun javascript inutile, et offre un rendu idéal !
 
+**COMPATIBLE GUTENBERG**
+Vous pouvez créer un bloc DPE-GES depuis le nouvel éditeur Gutenberg encore plus facilement.
 
 == Installation ==
 
@@ -36,7 +38,18 @@ Le résultat est entièrement généré en html/css, aucun javascript inutile, e
 
 3. Exemple de la fenètre de saisie de la valeur du DPE à insérer
 
+4. Ajout du bloc DPE-GES depuis le nouvel éditeur Gutenberg
+
+5. Paramétrage du bloc dans le nouvel éditeur Gutenberg
+
 == Changelog ==
+
+= 1.2 =
+* Gutenberg compatible
+* Fix css render
+
+= 1.1 =
+* Add French Translation
 
 = 1.0 =
 * Initial release.
