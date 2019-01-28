@@ -22,7 +22,7 @@ figure.diagnostic, figure.emission {
   display: block;
   float: none;
   width: 270px;
-  font-size: .76em;
+  font-size: 12px;
 }
 .diagnostic-title, .emission-title {
   font-family: Arial,sans-serif;
@@ -35,7 +35,7 @@ figure.diagnostic, figure.emission {
   color: #f26521;
   text-transform: uppercase;
 }
-.hidden {
+.dpe .hidden, .ges .hidden {
   position: absolute;
   width: 1px;
   height: 1px;

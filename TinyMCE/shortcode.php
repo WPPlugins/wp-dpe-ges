@@ -17,7 +17,6 @@ add_action( 'init', 'wpdpeges_add_shortcode');
 *  @return	(string)
 */
 function wpdpeges_html_dpe( $atts ){
-    wp_enqueue_style('wpdpeges-main');
     $dpe = shortcode_atts( array(
         'value' => '',
         'inline' => 'false'
@@ -47,7 +46,6 @@ function wpdpeges_html_dpe( $atts ){
 *  @return	(string)
 */
 function wpdpeges_html_ges( $atts ){
-    wp_enqueue_style('wpdpeges-main');
     $ges = shortcode_atts( array(
         'value' => '',
         'inline' => 'false'

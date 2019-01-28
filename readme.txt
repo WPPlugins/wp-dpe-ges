@@ -4,7 +4,7 @@ Donate link: http://happy-wordpress.fr/donate/
 Tags: dpe, ges, immobilier, diagnostic, performance, energétique, émissions gaz effet de serre
 Requires at least: 4.6
 Tested up to: 5.0.3
-Stable tag: 1.2
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -43,6 +43,9 @@ Vous pouvez créer un bloc DPE-GES depuis le nouvel éditeur Gutenberg encore pl
 5. Paramétrage du bloc dans le nouvel éditeur Gutenberg
 
 == Changelog ==
+
+= 1.2.1 =
+* Fix css conflict
 
 = 1.2 =
 * Gutenberg compatible

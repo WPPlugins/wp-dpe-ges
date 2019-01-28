@@ -1,11 +1,11 @@
 <?php
-$class = '';
+$class = 'wpdpeges';
 $classSC = '';
 if( $displayInline ) {
     if( ! $shortcode ):
-        $class = 'dpe-ges-inline';
+        $class .= ' dpe-ges-inline';
     else:
-        $classSC = ' dpeges-inline';
+        $classSC .= ' dpeges-inline';
     endif;
 }
 ?>
