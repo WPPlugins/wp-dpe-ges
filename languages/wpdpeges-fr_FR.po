@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: WP DPE-GES\n"
-"POT-Creation-Date: 2019-01-17 10:48+0100\n"
-"PO-Revision-Date: 2019-01-17 11:14+0100\n"
+"POT-Creation-Date: 2019-11-09 18:07+0100\n"
+"PO-Revision-Date: 2019-11-09 18:09+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: fr\n"
@@ -10,190 +10,231 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Poedit 2.2.1\n"
+"X-Generator: Poedit 2.2.3\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
-"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;"
-"_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: node_modules\n"
 
-#: TinyMCE/tiny-mce-locale.php:1
+#: TinyMCE/tiny-mce-locale.php:9
 msgid "Enter the DPE value"
 msgstr "Saisir la valeur DPE"
 
-#: TinyMCE/tiny-mce-locale.php:1
+#: TinyMCE/tiny-mce-locale.php:10
 msgid "Enter the GES value"
 msgstr "Saisir la valeur GES"
 
-#: TinyMCE/tiny-mce-locale.php:1
+#: TinyMCE/tiny-mce-locale.php:11 TinyMCE/tiny-mce-locale.php:12
 msgid "The value is invalid. It should be > 0."
 msgstr "Valeur non valide. Elle doit être > 0."
 
-#: TinyMCE/tiny-mce-locale.php:1
+#: TinyMCE/tiny-mce-locale.php:13
 msgid "Insert DPE Shortcode"
 msgstr "Insérer le shortcode DPE"
 
-#: TinyMCE/tiny-mce-locale.php:1
+#: TinyMCE/tiny-mce-locale.php:14
 msgid "Insert GES Shortcode"
 msgstr "Insérer me shortcode GES"
 
-#: TinyMCE/tiny-mce-locale.php:1
+#: TinyMCE/tiny-mce-locale.php:15
 msgid "Value"
 msgstr "Valeur"
 
-#: TinyMCE/tiny-mce-locale.php:1
+#: TinyMCE/tiny-mce-locale.php:16
 msgid "Display inline"
 msgstr "Afficher en ligne"
 
-#: TinyMCE/tiny-mce-locale.php:1
+#: TinyMCE/tiny-mce-locale.php:17
 msgid "Yes"
 msgstr "Oui"
 
-#: TinyMCE/tiny-mce-locale.php:1
+#: TinyMCE/tiny-mce-locale.php:18
 msgid "No"
 msgstr "Non"
 
-#: public/templates/dpeges.php:29 public/templates/dpeges.php:31
-#: src/dpeges/preview.js:28 src/dpeges/preview.js:30
+#: public/templates/dpeges.php:33 public/templates/dpeges.php:35
+#: src/init.php:56
 msgid "Energy performance diagnostic"
 msgstr "Diagnostic de Performance Energetique"
 
-#: public/templates/dpeges.php:33
+#: public/templates/dpeges.php:37 src/init.php:57
 msgid "Efficient housing"
 msgstr "Logement économe"
 
-#: public/templates/dpeges.php:33 public/templates/dpeges.php:45
+#: public/templates/dpeges.php:37 public/templates/dpeges.php:49
 msgid "Primary Energy Unit"
 msgstr "Unité de l'énergie primaire"
 
-#: public/templates/dpeges.php:33 public/templates/dpeges.php:45
+#: public/templates/dpeges.php:37 public/templates/dpeges.php:49
+#: src/init.php:58
 msgid "KWhep / m².year"
 msgstr "KWhEP / m².an"
 
-#: public/templates/dpeges.php:35
+#: public/templates/dpeges.php:39 src/init.php:59
 msgid "≤ 50"
 msgstr "≤ 50"
 
-#: public/templates/dpeges.php:36
+#: public/templates/dpeges.php:40 src/init.php:60
 msgid "51 to 90"
 msgstr "51 à 90"
 
-#: public/templates/dpeges.php:37
+#: public/templates/dpeges.php:41 src/init.php:61
 msgid "91 to 150"
 msgstr "91 à 150"
 
-#: public/templates/dpeges.php:38
+#: public/templates/dpeges.php:42 src/init.php:62
 msgid "151 to 230"
 msgstr "151 à 230"
 
-#: public/templates/dpeges.php:39
+#: public/templates/dpeges.php:43 src/init.php:63
 msgid "231 to 330"
 msgstr "231 à 330"
 
-#: public/templates/dpeges.php:40
+#: public/templates/dpeges.php:44 src/init.php:64
 msgid "331 to 450"
 msgstr "331 à 450"
 
-#: public/templates/dpeges.php:41
+#: public/templates/dpeges.php:45
 msgid "&gt; 450"
 msgstr "> 450"
 
-#: public/templates/dpeges.php:48
+#: public/templates/dpeges.php:52 src/init.php:66
 msgid "High energy housing"
 msgstr "Logement énergivore"
 
-#: public/templates/dpeges.php:68 public/templates/dpeges.php:70
+#: public/templates/dpeges.php:55 settings-page.php:30 src/init.php:85
+msgid "DPE blank"
+msgstr "DPE vierge"
+
+#: public/templates/dpeges.php:56 public/templates/dpeges.php:104
+#: src/init.php:87
+msgid "Non-usable consumption"
+msgstr "Consommations non exploitables"
+
+#: public/templates/dpeges.php:79 public/templates/dpeges.php:81
+#: src/init.php:67
 msgid "Emission of greenhouse gases"
 msgstr "Emission de Gaz à Effet de Serre"
 
-#: public/templates/dpeges.php:72
+#: public/templates/dpeges.php:83 src/init.php:68
 msgid "Low GHG emissions"
 msgstr "Faible émission de GES"
 
-#: public/templates/dpeges.php:72 public/templates/dpeges.php:85
+#: public/templates/dpeges.php:83 public/templates/dpeges.php:96
 msgid "Quantity of greenhouse gas emissions"
 msgstr "Quantité d'émissions de gaz à effet de serre"
 
-#: public/templates/dpeges.php:72 public/templates/dpeges.php:85
+#: public/templates/dpeges.php:83 public/templates/dpeges.php:96
+#: src/init.php:69
 msgid "KgeqCO2 / m².year"
 msgstr "KgéqCO2 / m².an"
 
-#: public/templates/dpeges.php:74
+#: public/templates/dpeges.php:85 src/init.php:70
 msgid "≤ 5"
 msgstr "≤ 5"
 
-#: public/templates/dpeges.php:75
+#: public/templates/dpeges.php:86 src/init.php:71
 msgid "6 to 10"
 msgstr "6 à 10"
 
-#: public/templates/dpeges.php:76
+#: public/templates/dpeges.php:87 src/init.php:72
 msgid "11 to 20"
 msgstr "11 à 20"
 
-#: public/templates/dpeges.php:77
+#: public/templates/dpeges.php:88 src/init.php:73
 msgid "21 to 35"
 msgstr "21 à 35"
 
-#: public/templates/dpeges.php:78
+#: public/templates/dpeges.php:89 src/init.php:74
 msgid "36 to 55"
 msgstr "36 à 55"
 
-#: public/templates/dpeges.php:79
+#: public/templates/dpeges.php:90 src/init.php:75
 msgid "56 to 80"
 msgstr "56 à 80"
 
-#: public/templates/dpeges.php:80
+#: public/templates/dpeges.php:91
 msgid "&gt; 80"
 msgstr "&gt; 80"
 
-#: public/templates/dpeges.php:89
+#: public/templates/dpeges.php:100 src/init.php:77
 msgid "High GHG emissions"
 msgstr "Forte émission de GES"
 
-#: src/dpeges/index.js:31
-msgid "DPE - GES"
-msgstr "DPE - GES"
+#: public/templates/dpeges.php:103 settings-page.php:38 src/init.php:86
+msgid "GES blank"
+msgstr "GES vierge"
 
-#: src/dpeges/index.js:35
+#: settings-page.php:4
+msgid "Settings"
+msgstr "Réglages"
+
+#: settings-page.php:16
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Vous n'avez pas les permissions suffisantes pour accéder à cette page."
+
+#: settings-page.php:23
+msgid "Shortcodes"
+msgstr "Shortcodes"
+
+#: settings-page.php:26
 msgid "DPE"
 msgstr "DPE"
 
-#: src/dpeges/index.js:36
+#: settings-page.php:34
 msgid "GES"
 msgstr "GES"
 
-#: src/dpeges/index.js:91
+#: src/init.php:55
 msgid "You must display at least 1 value"
 msgstr "Vous devez afficher au moins 1 valeur"
 
-#: src/dpeges/inspect.js:23
+#: src/init.php:65
+msgid "> 450"
+msgstr "> 450"
+
+#: src/init.php:76
+msgid "> 80"
+msgstr "> 80"
+
+#: src/init.php:78
 msgid "DPE-GES Values"
 msgstr "Valeurs de DPE-GES"
 
-#: src/dpeges/inspect.js:24 src/dpeges/inspect.js:27
+#: src/init.php:79
 msgid "DPE Value"
 msgstr "Valeur DPE"
 
-#: src/dpeges/inspect.js:31 src/dpeges/inspect.js:34
+#: src/init.php:80
 msgid "GES Value"
 msgstr "Valeur GES"
 
-#: src/dpeges/inspect.js:40
+#: src/init.php:81
 msgid "Display"
 msgstr "Afficher"
 
-#: src/dpeges/inspect.js:43
+#: src/init.php:82
 msgid "Display DPE"
 msgstr "Afficher DPE"
 
-#: src/dpeges/inspect.js:49
+#: src/init.php:83
 msgid "Display GES"
 msgstr "Afficher GES"
 
-#: src/dpeges/inspect.js:55
+#: src/init.php:84
 msgid "Display Inline"
 msgstr "Afficher en ligne"
+
+#~ msgid "DPE Blank"
+#~ msgstr "DPE vierge"
+
+#~ msgid "GES Blank"
+#~ msgstr "GES vierge"
+
+#~ msgid "DPE - GES"
+#~ msgstr "DPE - GES"
 
 #~ msgid "DPE value"
 #~ msgstr "Valeur DPE"

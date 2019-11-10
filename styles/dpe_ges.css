@@ -19,6 +19,7 @@
   margin: 0;
 }
 figure.diagnostic, figure.emission {
+  position: relative;
   display: block;
   float: none;
   width: 270px;
@@ -460,4 +461,30 @@ abbr[title], abbr[data-original-title] {
 }
 .emission-ges .numberG .emission-number:after {
   border-right-color: #8918de;
+}
+.dpe-blank, .ges-blank {
+  display: none;
+}
+.dpe-blank-active .diagnostic-scale, .ges-blank-active .emission-scale {
+  display: none;
+}
+.dpe-blank-active .dpe-blank, .ges-blank-active .ges-blank {
+  display: flex;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  z-index: 1;
+  opacity: 0.9;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.dpe-blank-title, .ges-blank-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+.dpe-blank-legend, .ges-blank-legend {
+  font-weight: bold;
 }

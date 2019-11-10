@@ -23,6 +23,8 @@ class DpeGes {
         $shortcode = false;
         $valueDPE = ! isset( $attributes['dpe_value'] ) ? 0 : $attributes['dpe_value'];
         $valueGES = ! isset( $attributes['ges_value'] ) ? 0 : $attributes['ges_value'];
+        $DPEBlank = empty( $attributes['dpe_value'] ) ? true : false;
+        $GESBlank = empty( $attributes['ges_value'] ) ? true : false;
         $displayInline = ! isset( $attributes['display_inline'] ) ? true : $attributes['display_inline'];
         $displayDPE = ! isset( $attributes['display_dpe'] ) ? true : $attributes['display_dpe'];
         $displayGES = ! isset( $attributes['display_ges'] ) ? true : $attributes['display_ges'];

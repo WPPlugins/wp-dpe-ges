@@ -1,11 +1,10 @@
 <?php
 /**
  * Plugin Name: WP DPE-GES
- * Plugin URI: https://wordpress.org/plugins/wp-dpe-ges/
  * Description: Afficher les étiquettes DPE et GES d'un bien immobilier.
  * Author: Sébastien Renaudeau
- * Author URI: http://happy-wordpress.fr
- * Version: 1.2.1
+ * Author URI: https://www.renaudeau.fr
+ * Version: 1.3
  * License: GPL2+
  * License URI: https://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain: wpdpeges
@@ -14,7 +13,7 @@
  */
 
 defined( 'ABSPATH' ) || die( 'What did you expect ?' );
-define( 'WPDPEGES_VERSION', '1.2.1' );
+define( 'WPDPEGES_VERSION', '1.3' );
 define( 'WPDPEGES_FILE', __FILE__ );
 define( 'WPDPEGES_PATH', realpath( plugin_dir_path( WPDPEGES_FILE ) ) . '/' );
 define( 'WPDPEGES_URL', plugin_dir_url( WPDPEGES_FILE ) );
@@ -26,6 +25,12 @@ function wpdpeges_languages(){
     load_plugin_textdomain( 'wpdpeges', false, dirname( plugin_basename( WPDPEGES_FILE ) ) . '/languages/' );
 }
 add_action('plugins_loaded', 'wpdpeges_languages' );
+
+/**
+ * Settings Page
+ */
+require_once WPDPEGES_PATH . 'settings-page.php';
+
 /**
  * Assets
  */

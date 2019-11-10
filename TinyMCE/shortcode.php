@@ -24,7 +24,7 @@ function wpdpeges_html_dpe( $atts ){
     ob_start();
     // Get template
     $shortcode = true;
-    $valueDPE = ! isset( $dpe['value'] ) ? 0 : $dpe['value'];
+    $valueDPE = ! isset( $dpe['value'] ) ? "" : $dpe['value'];
     $valueGES = 0;
     $displayInline = ! isset( $dpe['inline'] ) ? true : $dpe['inline'];
     $displayDPE = true;
@@ -54,7 +54,7 @@ function wpdpeges_html_ges( $atts ){
     // Get template
     $shortcode = true;
     $valueDPE = 0;
-    $valueGES = ! isset( $ges['value'] ) ? 0 : $ges['value'];
+    $valueGES = ! isset( $ges['value'] ) ? "" : $ges['value'];
     $displayInline = ! isset( $ges['inline'] ) ? true : $ges['inline'];
     $displayDPE = false;
     $displayGES = true;

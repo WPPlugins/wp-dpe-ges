@@ -82,6 +82,9 @@ function wp_dpe_ges_cgb_editor_assets() { // phpcs:ignore
 		'Display_DPE' => esc_html__( 'Display DPE', 'wpdpeges' ),
 		'Display_GES' => esc_html__( 'Display GES', 'wpdpeges' ),
 		'Display_Inline' => esc_html__( 'Display Inline', 'wpdpeges' ),
+		'DPE_blank' => esc_html__( 'DPE blank', 'wpdpeges' ),
+		'GES_blank' => esc_html__( 'GES blank', 'wpdpeges' ),
+		'Non_usable_consumption' => esc_html__( 'Non-usable consumption', 'wpdpeges' ),
 	) );	
 
 	// Styles.

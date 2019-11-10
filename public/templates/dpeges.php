@@ -1,6 +1,7 @@
 <?php
 $class = 'wpdpeges';
 $classSC = '';
+$classBlank = '';
 if( $displayInline ) {
     if( ! $shortcode ):
         $class .= ' dpe-ges-inline';
@@ -15,6 +16,9 @@ if( $displayInline ) {
     <?php
     // DPE
     if ($displayDPE):
+        if( empty($valueDPE) ):
+            $classBlank = ' dpe-blank-active';
+        endif;
         $lettre_dpe = '';
         if ($valueDPE <= 50): $lettre_dpe = 'A';
         elseif ($valueDPE <= 90): $lettre_dpe = 'B';
@@ -25,7 +29,7 @@ if( $displayInline ) {
         elseif ($valueDPE > 450): $lettre_dpe = 'G';
         endif;
         ?>
-        <div class="dpe<?php echo $classSC; ?>">
+        <div class="dpe<?php echo $classSC.$classBlank; ?>">
             <span class="title"><?php _e('Energy performance diagnostic', 'wpdpeges'); ?></span>
             <figure class="diagnostic diagnostic-dpe">
                 <figcaption class="diagnostic-title hidden"><?php _e('Energy performance diagnostic', 'wpdpeges'); ?></figcaption>
@@ -47,6 +51,10 @@ if( $displayInline ) {
                     </div>
                     <span><?php _e('High energy housing', 'wpdpeges'); ?></span>
                 </div>
+                <div class="dpe-blank">
+                    <span class="dpe-blank-title"><?php _e('DPE blank', 'wpdpeges'); ?></span>
+                    <span class="dpe-blank-legend"><?php _e('Non-usable consumption', 'wpdpeges'); ?></span>
+                </div>
             </figure>
         </div>
     <?php endif; ?>
@@ -54,6 +62,9 @@ if( $displayInline ) {
     <?php 
     // GES
     if ( $displayGES ):
+        if( empty($valueGES) ):
+            $classBlank = ' ges-blank-active';
+        endif;
         $lettre_ges = '';
         if ($valueGES <= 5): $lettre_ges = 'A';
         elseif($valueGES <= 10): $lettre_ges = 'B';
@@ -64,7 +75,7 @@ if( $displayInline ) {
         elseif($valueGES > 80): $lettre_ges = 'G';
     endif;
     ?>
-    <div class="ges<?php echo $classSC; ?>">
+    <div class="ges<?php echo $classSC.$classBlank; ?>">
         <span class="title"><?php _e('Emission of greenhouse gases', 'wpdpeges'); ?></span>
         <figure class="emission emission-ges">
             <figcaption class="emission-title hidden"><?php _e('Emission of greenhouse gases', 'wpdpeges'); ?></figcaption>
@@ -87,6 +98,10 @@ if( $displayInline ) {
                     </span>
                 </div>
                 <span><?php _e('High GHG emissions', 'wpdpeges'); ?></span>
+            </div>
+            <div class="ges-blank">
+                <span class="ges-blank-title"><?php _e('GES blank', 'wpdpeges'); ?></span>
+                <span class="ges-blank-legend"><?php _e('Non-usable consumption', 'wpdpeges'); ?></span>
             </div>
         </figure>
     </div>

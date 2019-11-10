@@ -1,10 +1,9 @@
 === WP DPE-GES ===
 Contributors: sebastienrenaudeau
-Donate link: http://happy-wordpress.fr/donate/
 Tags: dpe, ges, immobilier, diagnostic, performance, energétique, émissions gaz effet de serre
 Requires at least: 4.6
-Tested up to: 5.0.3
-Stable tag: 1.2.1
+Tested up to: 5.2.4
+Stable tag: 1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -33,16 +32,19 @@ Vous pouvez créer un bloc DPE-GES depuis le nouvel éditeur Gutenberg encore pl
 == Screenshots ==
 
 1. Rendu html des diagnotics
-
 2. Les boutons dans l'éditeur de texte facilite l'insertion des DPE/GES
-
 3. Exemple de la fenètre de saisie de la valeur du DPE à insérer
-
 4. Ajout du bloc DPE-GES depuis le nouvel éditeur Gutenberg
-
 5. Paramétrage du bloc dans le nouvel éditeur Gutenberg
+6. Une valeur vide affichera un DPE ou GES vierge
 
 == Changelog ==
+
+= 1.3 =
+* Add blank DPE/GES if you set no value
+* Add decimals values
+* Add settings page to display shortcodes examples
+* Fix compatibility with WooCommerce 3.8.0
 
 = 1.2.1 =
 * Fix css conflict
