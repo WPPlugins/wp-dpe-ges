@@ -1,171 +1,36 @@
+# Copyright (C) 2022 Sébastien Renaudeau
+# This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: WP DPE-GES\n"
-"POT-Creation-Date: 2019-11-09 18:07+0100\n"
-"PO-Revision-Date: 2019-11-09 18:09+0100\n"
+"Project-Id-Version: WP DPE-GES 1.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-dpe-ges\n"
+"POT-Creation-Date: 2022-01-16T14:14:56+00:00\n"
+"PO-Revision-Date: 2022-01-16 15:27+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
-"Language: fr\n"
+"Language: fr_FR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Poedit 2.2.3\n"
-"X-Poedit-Basepath: ..\n"
-"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
-"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
-"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-SearchPathExcluded-0: node_modules\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.0.1\n"
+"X-Domain: wpdpeges\n"
 
-#: TinyMCE/tiny-mce-locale.php:9
-msgid "Enter the DPE value"
-msgstr "Saisir la valeur DPE"
+#. Plugin Name of the plugin
+msgid "WP DPE-GES"
+msgstr "WP DPE-GES"
 
-#: TinyMCE/tiny-mce-locale.php:10
-msgid "Enter the GES value"
-msgstr "Saisir la valeur GES"
+#. Description of the plugin
+msgid "Display the DPE and GES labels of a property."
+msgstr "Afficher les étiquettes DPE et GES d'un bien immobilier."
 
-#: TinyMCE/tiny-mce-locale.php:11 TinyMCE/tiny-mce-locale.php:12
-msgid "The value is invalid. It should be > 0."
-msgstr "Valeur non valide. Elle doit être > 0."
+#. Author of the plugin
+msgid "Sébastien Renaudeau"
+msgstr "Sébastien Renaudeau"
 
-#: TinyMCE/tiny-mce-locale.php:13
-msgid "Insert DPE Shortcode"
-msgstr "Insérer le shortcode DPE"
-
-#: TinyMCE/tiny-mce-locale.php:14
-msgid "Insert GES Shortcode"
-msgstr "Insérer me shortcode GES"
-
-#: TinyMCE/tiny-mce-locale.php:15
-msgid "Value"
-msgstr "Valeur"
-
-#: TinyMCE/tiny-mce-locale.php:16
-msgid "Display inline"
-msgstr "Afficher en ligne"
-
-#: TinyMCE/tiny-mce-locale.php:17
-msgid "Yes"
-msgstr "Oui"
-
-#: TinyMCE/tiny-mce-locale.php:18
-msgid "No"
-msgstr "Non"
-
-#: public/templates/dpeges.php:33 public/templates/dpeges.php:35
-#: src/init.php:56
-msgid "Energy performance diagnostic"
-msgstr "Diagnostic de Performance Energetique"
-
-#: public/templates/dpeges.php:37 src/init.php:57
-msgid "Efficient housing"
-msgstr "Logement économe"
-
-#: public/templates/dpeges.php:37 public/templates/dpeges.php:49
-msgid "Primary Energy Unit"
-msgstr "Unité de l'énergie primaire"
-
-#: public/templates/dpeges.php:37 public/templates/dpeges.php:49
-#: src/init.php:58
-msgid "KWhep / m².year"
-msgstr "KWhEP / m².an"
-
-#: public/templates/dpeges.php:39 src/init.php:59
-msgid "≤ 50"
-msgstr "≤ 50"
-
-#: public/templates/dpeges.php:40 src/init.php:60
-msgid "51 to 90"
-msgstr "51 à 90"
-
-#: public/templates/dpeges.php:41 src/init.php:61
-msgid "91 to 150"
-msgstr "91 à 150"
-
-#: public/templates/dpeges.php:42 src/init.php:62
-msgid "151 to 230"
-msgstr "151 à 230"
-
-#: public/templates/dpeges.php:43 src/init.php:63
-msgid "231 to 330"
-msgstr "231 à 330"
-
-#: public/templates/dpeges.php:44 src/init.php:64
-msgid "331 to 450"
-msgstr "331 à 450"
-
-#: public/templates/dpeges.php:45
-msgid "&gt; 450"
-msgstr "> 450"
-
-#: public/templates/dpeges.php:52 src/init.php:66
-msgid "High energy housing"
-msgstr "Logement énergivore"
-
-#: public/templates/dpeges.php:55 settings-page.php:30 src/init.php:85
-msgid "DPE blank"
-msgstr "DPE vierge"
-
-#: public/templates/dpeges.php:56 public/templates/dpeges.php:104
-#: src/init.php:87
-msgid "Non-usable consumption"
-msgstr "Consommations non exploitables"
-
-#: public/templates/dpeges.php:79 public/templates/dpeges.php:81
-#: src/init.php:67
-msgid "Emission of greenhouse gases"
-msgstr "Emission de Gaz à Effet de Serre"
-
-#: public/templates/dpeges.php:83 src/init.php:68
-msgid "Low GHG emissions"
-msgstr "Faible émission de GES"
-
-#: public/templates/dpeges.php:83 public/templates/dpeges.php:96
-msgid "Quantity of greenhouse gas emissions"
-msgstr "Quantité d'émissions de gaz à effet de serre"
-
-#: public/templates/dpeges.php:83 public/templates/dpeges.php:96
-#: src/init.php:69
-msgid "KgeqCO2 / m².year"
-msgstr "KgéqCO2 / m².an"
-
-#: public/templates/dpeges.php:85 src/init.php:70
-msgid "≤ 5"
-msgstr "≤ 5"
-
-#: public/templates/dpeges.php:86 src/init.php:71
-msgid "6 to 10"
-msgstr "6 à 10"
-
-#: public/templates/dpeges.php:87 src/init.php:72
-msgid "11 to 20"
-msgstr "11 à 20"
-
-#: public/templates/dpeges.php:88 src/init.php:73
-msgid "21 to 35"
-msgstr "21 à 35"
-
-#: public/templates/dpeges.php:89 src/init.php:74
-msgid "36 to 55"
-msgstr "36 à 55"
-
-#: public/templates/dpeges.php:90 src/init.php:75
-msgid "56 to 80"
-msgstr "56 à 80"
-
-#: public/templates/dpeges.php:91
-msgid "&gt; 80"
-msgstr "&gt; 80"
-
-#: public/templates/dpeges.php:100 src/init.php:77
-msgid "High GHG emissions"
-msgstr "Forte émission de GES"
-
-#: public/templates/dpeges.php:103 settings-page.php:38 src/init.php:86
-msgid "GES blank"
-msgstr "GES vierge"
+#. Author URI of the plugin
+msgid "https://www.renaudeau.fr"
+msgstr "https://www.renaudeau.fr"
 
 #: settings-page.php:4
 msgid "Settings"
@@ -183,73 +48,239 @@ msgstr "Shortcodes"
 msgid "DPE"
 msgstr "DPE"
 
+#: settings-page.php:30 shortcode/dpeges-template.php:62
+#: shortcode/newdpeges-template.php:69 build/index.js:385 build/index.js:607
+#: src/preview-new.js:81 src/preview.js:57 build/index.js:235
+#: build/index.js:344
+msgid "DPE blank"
+msgstr "DPE vierge"
+
 #: settings-page.php:34
 msgid "GES"
 msgstr "GES"
 
-#: src/init.php:55
+#: settings-page.php:38 shortcode/dpeges-template.php:117
+#: shortcode/newdpeges-template.php:99 build/index.js:447 build/index.js:707
+#: src/preview-new.js:115 src/preview.js:103 build/index.js:269
+#: build/index.js:390
+msgid "GES blank"
+msgstr "GES vierge"
+
+#: settings-page.php:42
+msgid "New DPE/GES"
+msgstr "Nouveau DPE/GES"
+
+#: shortcode/dpeges-template.php:40 shortcode/dpeges-template.php:42
+#: shortcode/newdpeges-template.php:43 build/index.js:326 build/index.js:538
+#: build/index.js:542 src/preview-new.js:55 src/preview.js:35 src/preview.js:37
+#: build/index.js:209 build/index.js:322 build/index.js:324
+msgid "Energy performance diagnostic"
+msgstr "Diagnostic de performance énergétique"
+
+#: shortcode/dpeges-template.php:44 shortcode/newdpeges-template.php:57
+#: build/index.js:351 build/index.js:547 src/preview-new.js:69
+#: src/preview.js:39 build/index.js:223 build/index.js:326
+msgid "Efficient housing"
+msgstr "Logement économe"
+
+#: shortcode/dpeges-template.php:44 shortcode/dpeges-template.php:56
+#: shortcode/newdpeges-template.php:49 build/index.js:339 build/index.js:548
+#: src/preview-new.js:61 src/preview.js:39 build/index.js:215
+#: build/index.js:326
+msgid "Primary Energy Unit"
+msgstr "Unité de l'énergie primaire"
+
+#: shortcode/dpeges-template.php:44 shortcode/dpeges-template.php:56
+#: build/index.js:549 build/index.js:603 src/preview.js:39 src/preview.js:51
+#: build/index.js:326 build/index.js:338
+msgid "KWhep / m².year"
+msgstr "KWhEP / m².an"
+
+#: shortcode/dpeges-template.php:46 build/index.js:555 src/preview.js:41
+#: build/index.js:328
+msgid "≤ 50"
+msgstr "≤ 50"
+
+#: shortcode/dpeges-template.php:47 build/index.js:561 src/preview.js:42
+#: build/index.js:329
+msgid "51 to 90"
+msgstr "51 à 90"
+
+#: shortcode/dpeges-template.php:48 build/index.js:567 src/preview.js:43
+#: build/index.js:330
+msgid "91 to 150"
+msgstr "91 à 150"
+
+#: shortcode/dpeges-template.php:49 build/index.js:573 src/preview.js:44
+#: build/index.js:331
+msgid "151 to 230"
+msgstr "151 à 230"
+
+#: shortcode/dpeges-template.php:50 build/index.js:579 src/preview.js:45
+#: build/index.js:332
+msgid "231 to 330"
+msgstr "231 à 330"
+
+#: shortcode/dpeges-template.php:51 build/index.js:585 src/preview.js:46
+#: build/index.js:333
+msgid "331 to 450"
+msgstr "331 à 450"
+
+#: shortcode/dpeges-template.php:52
+msgid "&gt; 450"
+msgstr "&gt 450"
+
+#: shortcode/dpeges-template.php:59 shortcode/newdpeges-template.php:65
+#: build/index.js:381 build/index.js:603 src/preview-new.js:77
+#: src/preview.js:54 build/index.js:231 build/index.js:341
+msgid "High energy housing"
+msgstr "Logement énergivore"
+
+#: shortcode/dpeges-template.php:63 shortcode/dpeges-template.php:118
+#: shortcode/newdpeges-template.php:70 shortcode/newdpeges-template.php:100
+#: build/index.js:387 build/index.js:449 build/index.js:609 build/index.js:709
+#: src/preview-new.js:82 src/preview-new.js:116 src/preview.js:58
+#: src/preview.js:104 build/index.js:236 build/index.js:270 build/index.js:345
+#: build/index.js:391
+msgid "Non-usable consumption"
+msgstr "Consommations non exploitables"
+
+#: shortcode/dpeges-template.php:93 shortcode/dpeges-template.php:95
+#: build/index.js:638 build/index.js:642 src/preview.js:79 src/preview.js:81
+#: build/index.js:366 build/index.js:368
+msgid "Emission of greenhouse gases"
+msgstr "Emission de Gaz à Effet de Serre"
+
+#: shortcode/dpeges-template.php:97 shortcode/newdpeges-template.php:80
+#: build/index.js:404 build/index.js:647 src/preview-new.js:96
+#: src/preview.js:83 build/index.js:250 build/index.js:370
+msgid "Low GHG emissions"
+msgstr "Faible émission de GES"
+
+#: shortcode/dpeges-template.php:97 shortcode/dpeges-template.php:110
+#: shortcode/newdpeges-template.php:53 shortcode/newdpeges-template.php:93
+#: build/index.js:346 build/index.js:442 build/index.js:648 build/index.js:701
+#: src/preview-new.js:65 src/preview-new.js:109 src/preview.js:83
+#: src/preview.js:96 build/index.js:219 build/index.js:263 build/index.js:370
+#: build/index.js:383
+msgid "Quantity of greenhouse gas emissions"
+msgstr "Quantité d'émissions de gaz à effet de serre"
+
+#: shortcode/dpeges-template.php:97 shortcode/dpeges-template.php:110
+#: shortcode/newdpeges-template.php:93 build/index.js:443 build/index.js:649
+#: build/index.js:703 src/preview-new.js:109 src/preview.js:83
+#: src/preview.js:96 build/index.js:263 build/index.js:370 build/index.js:383
+msgid "KgeqCO2 / m².year"
+msgstr "KgéqCO2 / m².an"
+
+#: shortcode/dpeges-template.php:99 build/index.js:655 src/preview.js:85
+#: build/index.js:372
+msgid "≤ 5"
+msgstr "≤ 5"
+
+#: shortcode/dpeges-template.php:100 build/index.js:661 src/preview.js:86
+#: build/index.js:373
+msgid "6 to 10"
+msgstr "6 à 10"
+
+#: shortcode/dpeges-template.php:101 build/index.js:667 src/preview.js:87
+#: build/index.js:374
+msgid "11 to 20"
+msgstr "11 à 20"
+
+#: shortcode/dpeges-template.php:102 build/index.js:673 src/preview.js:88
+#: build/index.js:375
+msgid "21 to 35"
+msgstr "21 à 35"
+
+#: shortcode/dpeges-template.php:103 build/index.js:679 src/preview.js:89
+#: build/index.js:376
+msgid "36 to 55"
+msgstr "36 à 55"
+
+#: shortcode/dpeges-template.php:104 build/index.js:685 src/preview.js:90
+#: build/index.js:377
+msgid "56 to 80"
+msgstr "56 à 80"
+
+#: shortcode/dpeges-template.php:105
+msgid "&gt; 80"
+msgstr "&gt; 80"
+
+#: shortcode/dpeges-template.php:114 shortcode/newdpeges-template.php:88
+#: build/index.js:434 build/index.js:703 src/preview-new.js:104
+#: src/preview.js:100 build/index.js:258 build/index.js:387
+msgid "High GHG emissions"
+msgstr "Forte émission de GES"
+
+#: shortcode/newdpeges-template.php:49 build/index.js:340 src/preview-new.js:61
+#: build/index.js:215
+msgid "KWh/m².year"
+msgstr "KWh/m².an"
+
+#: shortcode/newdpeges-template.php:53 build/index.js:347 src/preview-new.js:65
+#: build/index.js:219
+msgid "kg CO2/m².year"
+msgstr "kg CO2/m².an"
+
+#: shortcode/newdpeges-template.php:76 build/index.js:395 src/preview-new.js:92
+#: build/index.js:246
+msgid "* Of which greenhouse gas emissions"
+msgstr "* Dont émissions de gaz à effet de serre"
+
+#: build/index.js:73 build/index.js:788 src/edit.js:53 src/save.js:41
+#: build/index.js:53 build/index.js:449
 msgid "You must display at least 1 value"
 msgstr "Vous devez afficher au moins 1 valeur"
 
-#: src/init.php:65
-msgid "> 450"
-msgstr "> 450"
-
-#: src/init.php:76
-msgid "> 80"
-msgstr "> 80"
-
-#: src/init.php:78
+#: build/index.js:173 src/inspector.js:14 build/index.js:113
 msgid "DPE-GES Values"
 msgstr "Valeurs de DPE-GES"
 
-#: src/init.php:79
+#: build/index.js:176 build/index.js:178 src/inspector.js:15
+#: src/inspector.js:18 build/index.js:114 build/index.js:117
 msgid "DPE Value"
 msgstr "Valeur DPE"
 
-#: src/init.php:80
+#: build/index.js:185 build/index.js:187 src/inspector.js:22
+#: src/inspector.js:25 build/index.js:121 build/index.js:124
 msgid "GES Value"
 msgstr "Valeur GES"
 
-#: src/init.php:81
+#: build/index.js:193 src/inspector.js:30 build/index.js:129
 msgid "Display"
 msgstr "Afficher"
 
-#: src/init.php:82
+#: build/index.js:195 src/inspector.js:32 build/index.js:131
+msgid "New DPE"
+msgstr "Nouveau DPE"
+
+#: build/index.js:201 src/inspector.js:37 build/index.js:136
 msgid "Display DPE"
 msgstr "Afficher DPE"
 
-#: src/init.php:83
+#: build/index.js:207 src/inspector.js:42 build/index.js:141
 msgid "Display GES"
 msgstr "Afficher GES"
 
-#: src/init.php:84
+#: build/index.js:213 src/inspector.js:47 build/index.js:146
 msgid "Display Inline"
 msgstr "Afficher en ligne"
 
-#~ msgid "DPE Blank"
-#~ msgstr "DPE vierge"
+#: build/index.js:591 src/preview.js:47 build/index.js:334
+msgid "> 450"
+msgstr "> 450"
 
-#~ msgid "GES Blank"
-#~ msgstr "GES vierge"
+#: build/index.js:691 src/preview.js:91 build/index.js:378
+msgid "> 80"
+msgstr "> 80"
 
-#~ msgid "DPE - GES"
-#~ msgstr "DPE - GES"
+#: block.json
+msgctxt "block title"
+msgid "DPE / GES"
+msgstr "DPE / GES"
 
-#~ msgid "DPE value"
-#~ msgstr "Valeur DPE"
-
-#~ msgid "Input your DPE value."
-#~ msgstr "Saisir la valeur DPE."
-
-#~ msgid "GES value"
-#~ msgstr "Valeur GES"
-
-#~ msgid "Input your GES value."
-#~ msgstr "Saisir la valeur GES."
-
-#~ msgid "DPE/GES Inline"
-#~ msgstr "DPE/GES en ligne"
-
-#~ msgid "Display DPE and GES inline."
-#~ msgstr "Afficher le DPE et GES en ligne."
+#: block.json
+msgctxt "block description"
+msgid "Display the DPE and GES labels of a property."
+msgstr "Afficher les étiquettes DPE et GES d'un bien immobilier."

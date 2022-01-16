@@ -1,9 +1,9 @@
 === WP DPE-GES ===
 Contributors: sebastienrenaudeau
 Tags: dpe, ges, immobilier, diagnostic, performance, energétique, émissions gaz effet de serre
-Requires at least: 4.6
-Tested up to: 5.2.4
-Stable tag: 1.3
+Requires at least: 5.8
+Tested up to: 5.8.3
+Stable tag: 1.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -11,12 +11,16 @@ Afficher le Diagnostic de Performance Énergétique (DPE) et/ou les émissions d
 
 == Description ==
 
-Ajoutez en toute décontraction le rapport énergétique DPE et GES d'un bien immobilier sur votre site. Tout se fait en 1 clic via l'éditeur de texte de Wordpress, vous devez seulement saisir la valeur.
+Ajoutez en toute décontraction le rapport énergétique DPE et GES d'un bien immobilier sur votre site.
 
 Le résultat est entièrement généré en html/css, aucun javascript inutile, et offre un rendu idéal !
 
 **COMPATIBLE GUTENBERG**
 Vous pouvez créer un bloc DPE-GES depuis le nouvel éditeur Gutenberg encore plus facilement.
+
+**NOUVEAU DPE 2021**
+Cette extension prend en charge l'affichage des nouvelles étiquettes DPE 2021.
+
 
 == Installation ==
 
@@ -39,6 +43,11 @@ Vous pouvez créer un bloc DPE-GES depuis le nouvel éditeur Gutenberg encore pl
 6. Une valeur vide affichera un DPE ou GES vierge
 
 == Changelog ==
+
+= 1.4 =
+* Add new DPE 2021
+* Fix Gutenberg issues
+* Remove TinyMCE support
 
 = 1.3 =
 * Add blank DPE/GES if you set no value

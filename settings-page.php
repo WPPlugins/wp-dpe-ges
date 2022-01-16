@@ -38,6 +38,10 @@ function wpdpeges_admin_settings(){
                     <th><?php echo __('GES blank', 'wpdpeges'); ?></th>
                     <td><input id="shortcode-4" name="shortcode[]" style="width:100%" class="shortcode" type="text" value='[ges value="" inline="true"]' readonly></td>
                 </tr>
+                <tr>
+                    <th><?php echo __('New DPE/GES', 'wpdpeges'); ?></th>
+                    <td><input id="shortcode-5" name="shortcode[]" style="width:100%" class="shortcode" type="text" value='[dpeges dpe_value="256" ges_value="27" inline="true"]' readonly></td>
+                </tr>
             </table>
     </div>
 <?php

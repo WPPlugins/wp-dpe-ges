@@ -1,55 +1,46 @@
 <?php
 /**
- * Plugin Name: WP DPE-GES
- * Description: Afficher les étiquettes DPE et GES d'un bien immobilier.
- * Author: Sébastien Renaudeau
- * Author URI: https://www.renaudeau.fr
- * Version: 1.3
- * License: GPL2+
- * License URI: https://www.gnu.org/licenses/gpl-2.0.txt
- * Text Domain: wpdpeges
- * Domain Path: /languages
+ * Plugin Name:       WP DPE-GES
+ * Description:       Display the DPE and GES labels of a property.
+ * Requires at least: 5.8
+ * Requires PHP:      7.0
+ * Version:           1.4
+ * Author:            Sébastien Renaudeau
+ * Author URI: 		  https://www.renaudeau.fr
+ * License:           GPL-2.0-or-later
+ * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+ * Text Domain:       wpdpeges
  *
+ * @package           create-block
  */
-
-defined( 'ABSPATH' ) || die( 'What did you expect ?' );
-define( 'WPDPEGES_VERSION', '1.3' );
-define( 'WPDPEGES_FILE', __FILE__ );
-define( 'WPDPEGES_PATH', realpath( plugin_dir_path( WPDPEGES_FILE ) ) . '/' );
-define( 'WPDPEGES_URL', plugin_dir_url( WPDPEGES_FILE ) );
 
 /**
- * i18n
+ * Registers the block using the metadata loaded from the `block.json` file.
+ * Behind the scenes, it registers also all assets so they can be enqueued
+ * through the block editor in the corresponding context.
+ *
+ * @see https://developer.wordpress.org/block-editor/tutorials/block-tutorial/writing-your-first-block-type/
+ */
+function create_block_wp_dpe_ges_block_init() {
+	register_block_type( __DIR__ );
+    wp_set_script_translations( 'create-block-wp-dpe-ges-editor-script', 'wpdpeges', plugin_dir_path( __FILE__ ) . 'languages'  );   
+}
+add_action( 'init', 'create_block_wp_dpe_ges_block_init' );
+
+/**
+ * i18n for Shortcode
  */
 function wpdpeges_languages(){
-    load_plugin_textdomain( 'wpdpeges', false, dirname( plugin_basename( WPDPEGES_FILE ) ) . '/languages/' );
+    load_plugin_textdomain( 'wpdpeges', false, dirname( plugin_basename( __FILE__ ) ) . '/languages/' );
 }
 add_action('plugins_loaded', 'wpdpeges_languages' );
 
 /**
  * Settings Page
  */
-require_once WPDPEGES_PATH . 'settings-page.php';
+require_once plugin_dir_path( __FILE__ ) . 'settings-page.php';
 
 /**
- * Assets
+ * Shortcode
  */
-function wpdpeges_register_assets() {
-    wp_enqueue_style('wpdpeges-main', WPDPEGES_URL . 'styles/dpe_ges.css', array(), WPDPEGES_VERSION );            
-}
-add_action('init', 'wpdpeges_register_assets' );
-
-/**
- * Classic Editor Initializer.
- */
-require_once WPDPEGES_PATH . 'TinyMCE/tiny-mce-buttons.php';
-require_once WPDPEGES_PATH . 'TinyMCE/shortcode.php';
-
-/**
- * Gutenberg Block Initializer.
- */
-require_once plugin_dir_path( __FILE__ ) . 'src/init.php';
-
-require plugin_dir_path( __FILE__ ) . 'classes/wp-dpe-ges.php';
-$WPDpeGes = new WPDpeGes();
-$WPDpeGes->run();   
+require_once plugin_dir_path( __FILE__ ) . 'shortcode/shortcode.php';
