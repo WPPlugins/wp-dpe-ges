@@ -25,7 +25,7 @@ if ( (is_numeric($ges_value) && $ges_value < 6) || (is_string($ges_value) && str
 }else if( (is_numeric($ges_value) && $ges_value >= 100) || (is_string($ges_value) && strtoupper($ges_value) == 'G') ){ $lettre_ges = 'G';
 };
 
-$comparer_lettre = ['A' => 1, 'B' => 2, 'C' => 3, 'D' => 4, 'E' => 5, 'F' => 6, 'G' => 7];
+$comparer_lettre = ['' => 0, 'A' => 1, 'B' => 2, 'C' => 3, 'D' => 4, 'E' => 5, 'F' => 6, 'G' => 7];
 if( $comparer_lettre[$lettre_ges] > $comparer_lettre[$lettre_dpe] ){
     $lettre_dpe = $lettre_ges;
 }

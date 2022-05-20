@@ -3,7 +3,7 @@ Contributors: sebastienrenaudeau
 Tags: dpe, ges, immobilier, diagnostic, performance, energétique, émissions gaz effet de serre
 Requires at least: 5.8
 Tested up to: 5.8.3
-Stable tag: 1.4
+Stable tag: 1.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -43,6 +43,10 @@ Cette extension prend en charge l'affichage des nouvelles étiquettes DPE 2021.
 6. Une valeur vide affichera un DPE ou GES vierge
 
 == Changelog ==
+= 1.5 =
+* Retour du bouton dans l'éditeur classique
+* Corrections CSS (desktop et mobile)
+* Ajout de valeur dynamique via champs personnalisés (merci à @tsimmo pour la suggestion)
 
 = 1.4 =
 * Add new DPE 2021

@@ -23,6 +23,12 @@
                                 type: 'textbox',
                                 value: '1'
                             },
+                            {
+                                label: ed.getLang('wpdpeges_tinymce_plugin.metaDPEvalue'),
+                                name: 'metaDPEvalue',
+                                type: 'textbox',
+                                value: ''
+                            },
 	                    {
 	                        label: ed.getLang('wpdpeges_tinymce_plugin.displayInline'),
 	                        name: 'inline',
@@ -36,16 +42,17 @@
                     onsubmit: function (e) {
                         var inline = e.data['inline'];
                         var number = e.data['value'];
-                        if (number !== null) {
-                            number = parseFloat(number);
-                            if (number > 0) {
-                                shortcode = '[dpe value="' + number + '" inline="' + inline + '"/]';
-                                ed.execCommand('mceInsertContent', 0, shortcode);
-                            }else {
-                                shortcode = '[dpe value="" inline="' + inline + '"/]';
-                                ed.execCommand('mceInsertContent', 0, shortcode);
-                                //ed.windowManager.alert( ed.getLang('wpdpeges_tinymce_plugin.alertDPEValue') );
-                            }
+                        number = parseFloat(number);
+                        var metaDPEvalue = e.data['metaDPEvalue'];
+                        if (metaDPEvalue != "") {
+                            shortcode = '[dpe meta_key="' + metaDPEvalue + '" inline="' + inline + '"/]';
+                            ed.execCommand('mceInsertContent', 0, shortcode);
+                        }else if (number > 0) {
+                            shortcode = '[dpe value="' + number + '" inline="' + inline + '"/]';
+                            ed.execCommand('mceInsertContent', 0, shortcode);
+                        }else {
+                            shortcode = '[dpe value="" inline="' + inline + '"/]';
+                            ed.execCommand('mceInsertContent', 0, shortcode);
                         }
                     }
                 });
@@ -64,6 +71,12 @@
                                 type: 'textbox',
                                 value: '1'
                             },
+                            {
+                                label: ed.getLang('wpdpeges_tinymce_plugin.metaGESvalue'),
+                                name: 'metaGESvalue',
+                                type: 'textbox',
+                                value: ''
+                            },
 	                    {
 	                        label: ed.getLang('wpdpeges_tinymce_plugin.displayInline'),
 	                        name: 'inline',
@@ -77,17 +90,75 @@
                     onsubmit: function (e) {
                         var inline = e.data['inline'];
                         var number = e.data['value'];
-                        if (number !== null) {
-                            number = parseFloat(number);
-                            if (number > 0) {
-                                shortcode = '[ges value="' + number + '" inline="' + inline + '"/]';
-                                ed.execCommand('mceInsertContent', 0, shortcode);
-                            }else {
-                                shortcode = '[ges value="" inline="' + inline + '"/]';
-                                ed.execCommand('mceInsertContent', 0, shortcode);
-                                //ed.windowManager.alert( ed.getLang('wpdpeges_tinymce_plugin.alertGESValue') );
-                            }
+                        number = parseFloat(number);
+                        var metaGESvalue = e.data['metaGESvalue'];
+                        if (metaGESvalue != "") {
+                            shortcode = '[ges meta_key="' + metaGESvalue + '" inline="' + inline + '"/]';
+                            ed.execCommand('mceInsertContent', 0, shortcode);
+                        }else if (number > 0) {
+                            shortcode = '[ges value="' + number + '" inline="' + inline + '"/]';
+                            ed.execCommand('mceInsertContent', 0, shortcode);
+                        }else {
+                            shortcode = '[ges value="" inline="' + inline + '"/]';
+                            ed.execCommand('mceInsertContent', 0, shortcode);
                         }
+                    }
+                });
+            });
+            ed.addButton('DPEGES', {
+                title : ed.getLang('wpdpeges_tinymce_plugin.titleDPEGES'),
+                cmd : 'dpeges',
+                image : url + '/../images/tinymce-dpeges.png'
+            });
+            ed.addCommand('dpeges', function() {
+                ed.windowManager.open({
+                    title: ed.getLang('wpdpeges_tinymce_plugin.titleDPEGES'),
+                    body: [{
+                                label: ed.getLang('wpdpeges_tinymce_plugin.DPEvalue'),
+                                name: 'dpevalue',
+                                type: 'textbox',
+                                value: '1'
+                            },
+                            {
+                                label: ed.getLang('wpdpeges_tinymce_plugin.GESvalue'),
+                                name: 'gesvalue',
+                                type: 'textbox',
+                                value: '1'
+                            },
+                            {
+                                label: ed.getLang('wpdpeges_tinymce_plugin.metaDPEvalue'),
+                                name: 'metaDPEvalue',
+                                type: 'textbox',
+                                value: ''
+                            },
+                            {
+                                label: ed.getLang('wpdpeges_tinymce_plugin.metaGESvalue'),
+                                name: 'metaGESvalue',
+                                type: 'textbox',
+                                value: ''
+                            },
+	                    {
+	                        label: ed.getLang('wpdpeges_tinymce_plugin.displayInline'),
+	                        name: 'inline',
+	                        type: 'listbox',
+	                        values: [
+	                            {text: ed.getLang('wpdpeges_tinymce_plugin.yes'), value: 'true'},
+	                            {text: ed.getLang('wpdpeges_tinymce_plugin.no'), value: 'false'}
+	                        ]
+	                    }
+                    ],
+                    onsubmit: function (e) {
+                        var inline = e.data['inline'];
+                        var dpe = e.data['dpevalue'];
+                        var ges = e.data['gesvalue'];
+                        var metaDPEvalue = e.data['metaDPEvalue'];
+                        var metaGESvalue = e.data['metaGESvalue'];
+                        if( metaDPEvalue != null || metaGESvalue != null){
+                            shortcode = '[dpeges dpe_meta_key="' + metaDPEvalue + '" ges_meta_key="' + metaGESvalue + '" inline="' + inline + '"/]';
+                        }else{
+                            shortcode = '[dpeges dpe_value="' + dpe + '" ges_value="' + ges + '" inline="' + inline + '"/]';
+                        }
+                        ed.execCommand('mceInsertContent', 0, shortcode);
                     }
                 });
             });

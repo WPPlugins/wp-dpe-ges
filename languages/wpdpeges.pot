@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2022-01-16T14:14:56+00:00\n"
+"POT-Creation-Date: 2022-05-15T09:49:46+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.5.0\n"
 "X-Domain: wpdpeges\n"
@@ -49,123 +49,135 @@ msgstr ""
 #: settings-page.php:30
 #: shortcode/dpeges-template.php:62
 #: shortcode/newdpeges-template.php:69
-#: build/index.js:385
-#: build/index.js:607
-#: src/preview-new.js:81
+#: build/index.js:399
+#: build/index.js:621
+#: src/preview-new.js:92
 #: src/preview.js:57
-#: build/index.js:235
-#: build/index.js:344
+#: build/index.js:246
+#: build/index.js:355
 msgid "DPE blank"
 msgstr ""
 
 #: settings-page.php:34
-msgid "GES"
+msgid "DPE with meta key"
 msgstr ""
 
 #: settings-page.php:38
-#: shortcode/dpeges-template.php:117
-#: shortcode/newdpeges-template.php:99
-#: build/index.js:447
-#: build/index.js:707
-#: src/preview-new.js:115
-#: src/preview.js:103
-#: build/index.js:269
-#: build/index.js:390
-msgid "GES blank"
+msgid "GES"
 msgstr ""
 
 #: settings-page.php:42
+#: shortcode/dpeges-template.php:117
+#: shortcode/newdpeges-template.php:99
+#: build/index.js:461
+#: build/index.js:721
+#: src/preview-new.js:126
+#: src/preview.js:103
+#: build/index.js:280
+#: build/index.js:401
+msgid "GES blank"
+msgstr ""
+
+#: settings-page.php:46
+msgid "GES with meta key"
+msgstr ""
+
+#: settings-page.php:50
 msgid "New DPE/GES"
+msgstr ""
+
+#: settings-page.php:54
+msgid "New DPE/GES with meta key"
 msgstr ""
 
 #: shortcode/dpeges-template.php:40
 #: shortcode/dpeges-template.php:42
 #: shortcode/newdpeges-template.php:43
-#: build/index.js:326
-#: build/index.js:538
-#: build/index.js:542
-#: src/preview-new.js:55
+#: build/index.js:340
+#: build/index.js:552
+#: build/index.js:556
+#: src/preview-new.js:66
 #: src/preview.js:35
 #: src/preview.js:37
-#: build/index.js:209
-#: build/index.js:322
-#: build/index.js:324
+#: build/index.js:220
+#: build/index.js:333
+#: build/index.js:335
 msgid "Energy performance diagnostic"
 msgstr ""
 
 #: shortcode/dpeges-template.php:44
 #: shortcode/newdpeges-template.php:57
-#: build/index.js:351
-#: build/index.js:547
-#: src/preview-new.js:69
+#: build/index.js:365
+#: build/index.js:561
+#: src/preview-new.js:80
 #: src/preview.js:39
-#: build/index.js:223
-#: build/index.js:326
+#: build/index.js:234
+#: build/index.js:337
 msgid "Efficient housing"
 msgstr ""
 
 #: shortcode/dpeges-template.php:44
 #: shortcode/dpeges-template.php:56
 #: shortcode/newdpeges-template.php:49
-#: build/index.js:339
-#: build/index.js:548
-#: src/preview-new.js:61
+#: build/index.js:353
+#: build/index.js:562
+#: src/preview-new.js:72
 #: src/preview.js:39
-#: build/index.js:215
-#: build/index.js:326
+#: build/index.js:226
+#: build/index.js:337
 msgid "Primary Energy Unit"
 msgstr ""
 
 #: shortcode/dpeges-template.php:44
 #: shortcode/dpeges-template.php:56
-#: build/index.js:549
-#: build/index.js:603
+#: build/index.js:563
+#: build/index.js:617
 #: src/preview.js:39
 #: src/preview.js:51
-#: build/index.js:326
-#: build/index.js:338
+#: build/index.js:337
+#: build/index.js:349
 msgid "KWhep / m².year"
 msgstr ""
 
 #: shortcode/dpeges-template.php:46
-#: build/index.js:555
+#: build/index.js:569
 #: src/preview.js:41
-#: build/index.js:328
+#: build/index.js:339
 msgid "≤ 50"
 msgstr ""
 
 #: shortcode/dpeges-template.php:47
-#: build/index.js:561
+#: build/index.js:575
 #: src/preview.js:42
-#: build/index.js:329
+#: build/index.js:340
 msgid "51 to 90"
 msgstr ""
 
 #: shortcode/dpeges-template.php:48
-#: build/index.js:567
+#: build/index.js:581
 #: src/preview.js:43
-#: build/index.js:330
+#: build/index.js:341
 msgid "91 to 150"
 msgstr ""
 
 #: shortcode/dpeges-template.php:49
-#: build/index.js:573
+#: build/index.js:587
 #: src/preview.js:44
-#: build/index.js:331
+#: build/index.js:342
 msgid "151 to 230"
 msgstr ""
 
 #: shortcode/dpeges-template.php:50
-#: build/index.js:579
+#: build/index.js:593
 #: src/preview.js:45
-#: build/index.js:332
+#: build/index.js:343
 msgid "231 to 330"
 msgstr ""
 
 #: shortcode/dpeges-template.php:51
-#: build/index.js:585
+#: build/index.js:599
 #: src/preview.js:46
-#: build/index.js:333
+#: build/index.js:344
 msgid "331 to 450"
 msgstr ""
 
@@ -175,12 +187,12 @@ msgstr ""
 
 #: shortcode/dpeges-template.php:59
 #: shortcode/newdpeges-template.php:65
-#: build/index.js:381
-#: build/index.js:603
-#: src/preview-new.js:77
+#: build/index.js:395
+#: build/index.js:617
+#: src/preview-new.js:88
 #: src/preview.js:54
-#: build/index.js:231
-#: build/index.js:341
+#: build/index.js:242
+#: build/index.js:352
 msgid "High energy housing"
 msgstr ""
 
@@ -188,40 +200,40 @@ msgstr ""
 #: shortcode/dpeges-template.php:118
 #: shortcode/newdpeges-template.php:70
 #: shortcode/newdpeges-template.php:100
-#: build/index.js:387
-#: build/index.js:449
-#: build/index.js:609
-#: build/index.js:709
-#: src/preview-new.js:82
-#: src/preview-new.js:116
+#: build/index.js:401
+#: build/index.js:463
+#: build/index.js:623
+#: build/index.js:723
+#: src/preview-new.js:93
+#: src/preview-new.js:127
 #: src/preview.js:58
 #: src/preview.js:104
-#: build/index.js:236
-#: build/index.js:270
-#: build/index.js:345
-#: build/index.js:391
+#: build/index.js:247
+#: build/index.js:281
+#: build/index.js:356
+#: build/index.js:402
 msgid "Non-usable consumption"
 msgstr ""
 
 #: shortcode/dpeges-template.php:93
 #: shortcode/dpeges-template.php:95
-#: build/index.js:638
-#: build/index.js:642
+#: build/index.js:652
+#: build/index.js:656
 #: src/preview.js:79
 #: src/preview.js:81
-#: build/index.js:366
-#: build/index.js:368
+#: build/index.js:377
+#: build/index.js:379
 msgid "Emission of greenhouse gases"
 msgstr ""
 
 #: shortcode/dpeges-template.php:97
 #: shortcode/newdpeges-template.php:80
-#: build/index.js:404
-#: build/index.js:647
-#: src/preview-new.js:96
+#: build/index.js:418
+#: build/index.js:661
+#: src/preview-new.js:107
 #: src/preview.js:83
-#: build/index.js:250
-#: build/index.js:370
+#: build/index.js:261
+#: build/index.js:381
 msgid "Low GHG emissions"
 msgstr ""
 
@@ -229,75 +241,75 @@ msgstr ""
 #: shortcode/dpeges-template.php:110
 #: shortcode/newdpeges-template.php:53
 #: shortcode/newdpeges-template.php:93
-#: build/index.js:346
-#: build/index.js:442
-#: build/index.js:648
-#: build/index.js:701
-#: src/preview-new.js:65
-#: src/preview-new.js:109
+#: build/index.js:360
+#: build/index.js:456
+#: build/index.js:662
+#: build/index.js:715
+#: src/preview-new.js:76
+#: src/preview-new.js:120
 #: src/preview.js:83
 #: src/preview.js:96
-#: build/index.js:219
-#: build/index.js:263
-#: build/index.js:370
-#: build/index.js:383
+#: build/index.js:230
+#: build/index.js:274
+#: build/index.js:381
+#: build/index.js:394
 msgid "Quantity of greenhouse gas emissions"
 msgstr ""
 
 #: shortcode/dpeges-template.php:97
 #: shortcode/dpeges-template.php:110
 #: shortcode/newdpeges-template.php:93
-#: build/index.js:443
-#: build/index.js:649
-#: build/index.js:703
-#: src/preview-new.js:109
+#: build/index.js:457
+#: build/index.js:663
+#: build/index.js:717
+#: src/preview-new.js:120
 #: src/preview.js:83
 #: src/preview.js:96
-#: build/index.js:263
-#: build/index.js:370
-#: build/index.js:383
+#: build/index.js:274
+#: build/index.js:381
+#: build/index.js:394
 msgid "KgeqCO2 / m².year"
 msgstr ""
 
 #: shortcode/dpeges-template.php:99
-#: build/index.js:655
+#: build/index.js:669
 #: src/preview.js:85
-#: build/index.js:372
+#: build/index.js:383
 msgid "≤ 5"
 msgstr ""
 
 #: shortcode/dpeges-template.php:100
-#: build/index.js:661
+#: build/index.js:675
 #: src/preview.js:86
-#: build/index.js:373
+#: build/index.js:384
 msgid "6 to 10"
 msgstr ""
 
 #: shortcode/dpeges-template.php:101
-#: build/index.js:667
+#: build/index.js:681
 #: src/preview.js:87
-#: build/index.js:374
+#: build/index.js:385
 msgid "11 to 20"
 msgstr ""
 
 #: shortcode/dpeges-template.php:102
-#: build/index.js:673
+#: build/index.js:687
 #: src/preview.js:88
-#: build/index.js:375
+#: build/index.js:386
 msgid "21 to 35"
 msgstr ""
 
 #: shortcode/dpeges-template.php:103
-#: build/index.js:679
+#: build/index.js:693
 #: src/preview.js:89
-#: build/index.js:376
+#: build/index.js:387
 msgid "36 to 55"
 msgstr ""
 
 #: shortcode/dpeges-template.php:104
-#: build/index.js:685
+#: build/index.js:699
 #: src/preview.js:90
-#: build/index.js:377
+#: build/index.js:388
 msgid "56 to 80"
 msgstr ""
 
@@ -307,53 +319,70 @@ msgstr ""
 
 #: shortcode/dpeges-template.php:114
 #: shortcode/newdpeges-template.php:88
-#: build/index.js:434
-#: build/index.js:703
-#: src/preview-new.js:104
+#: build/index.js:448
+#: build/index.js:717
+#: src/preview-new.js:115
 #: src/preview.js:100
-#: build/index.js:258
-#: build/index.js:387
+#: build/index.js:269
+#: build/index.js:398
 msgid "High GHG emissions"
 msgstr ""
 
 #: shortcode/newdpeges-template.php:49
-#: build/index.js:340
-#: src/preview-new.js:61
-#: build/index.js:215
+#: build/index.js:354
+#: src/preview-new.js:72
+#: build/index.js:226
 msgid "KWh/m².year"
 msgstr ""
 
 #: shortcode/newdpeges-template.php:53
-#: build/index.js:347
-#: src/preview-new.js:65
-#: build/index.js:219
+#: build/index.js:361
+#: src/preview-new.js:76
+#: build/index.js:230
 msgid "kg CO2/m².year"
 msgstr ""
 
 #: shortcode/newdpeges-template.php:76
-#: build/index.js:395
-#: src/preview-new.js:92
-#: build/index.js:246
+#: build/index.js:409
+#: src/preview-new.js:103
+#: build/index.js:257
 msgid "* Of which greenhouse gas emissions"
 msgstr ""
 
-#: build/index.js:73
-#: build/index.js:788
-#: src/edit.js:53
-#: src/save.js:41
-#: build/index.js:53
-#: build/index.js:449
-msgid "You must display at least 1 value"
+#: TinyMCE/tiny-mce-locale.php:9
+msgid "Insert DPE Shortcode"
 msgstr ""
 
-#: build/index.js:173
-#: src/inspector.js:14
-#: build/index.js:113
-msgid "DPE-GES Values"
+#: TinyMCE/tiny-mce-locale.php:10
+msgid "Insert GES Shortcode"
 msgstr ""
 
-#: build/index.js:176
+#: TinyMCE/tiny-mce-locale.php:11
+msgid "Value"
+msgstr ""
+
+#: TinyMCE/tiny-mce-locale.php:12
+#: build/index.js:215
+#: src/inspector.js:47
+#: build/index.js:146
+msgid "Display Inline"
+msgstr ""
+
+#: TinyMCE/tiny-mce-locale.php:13
+msgid "Yes"
+msgstr ""
+
+#: TinyMCE/tiny-mce-locale.php:14
+msgid "No"
+msgstr ""
+
+#: TinyMCE/tiny-mce-locale.php:15
+msgid "Insert new DPE/GES Shortcode"
+msgstr ""
+
+#: TinyMCE/tiny-mce-locale.php:16
 #: build/index.js:178
+#: build/index.js:180
 #: src/inspector.js:15
 #: src/inspector.js:18
 #: build/index.js:114
@@ -361,8 +390,9 @@ msgstr ""
 msgid "DPE Value"
 msgstr ""
 
-#: build/index.js:185
+#: TinyMCE/tiny-mce-locale.php:17
 #: build/index.js:187
+#: build/index.js:189
 #: src/inspector.js:22
 #: src/inspector.js:25
 #: build/index.js:121
@@ -370,45 +400,62 @@ msgstr ""
 msgid "GES Value"
 msgstr ""
 
-#: build/index.js:193
+#: TinyMCE/tiny-mce-locale.php:18
+msgid "DPE Meta Key"
+msgstr ""
+
+#: TinyMCE/tiny-mce-locale.php:19
+msgid "GES Meta Key"
+msgstr ""
+
+#: build/index.js:73
+#: build/index.js:803
+#: src/edit.js:53
+#: src/save.js:41
+#: build/index.js:53
+#: build/index.js:460
+msgid "You must display at least 1 value"
+msgstr ""
+
+#: build/index.js:175
+#: src/inspector.js:14
+#: build/index.js:113
+msgid "DPE-GES Values"
+msgstr ""
+
+#: build/index.js:195
 #: src/inspector.js:30
 #: build/index.js:129
 msgid "Display"
 msgstr ""
 
-#: build/index.js:195
+#: build/index.js:197
 #: src/inspector.js:32
 #: build/index.js:131
 msgid "New DPE"
 msgstr ""
 
-#: build/index.js:201
+#: build/index.js:203
 #: src/inspector.js:37
 #: build/index.js:136
 msgid "Display DPE"
 msgstr ""
 
-#: build/index.js:207
+#: build/index.js:209
 #: src/inspector.js:42
 #: build/index.js:141
 msgid "Display GES"
 msgstr ""
 
-#: build/index.js:213
-#: src/inspector.js:47
-#: build/index.js:146
-msgid "Display Inline"
-msgstr ""
-
-#: build/index.js:591
+#: build/index.js:605
 #: src/preview.js:47
-#: build/index.js:334
+#: build/index.js:345
 msgid "> 450"
 msgstr ""
 
-#: build/index.js:691
+#: build/index.js:705
 #: src/preview.js:91
-#: build/index.js:378
+#: build/index.js:389
 msgid "> 80"
 msgstr ""
 

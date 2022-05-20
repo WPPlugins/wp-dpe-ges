@@ -1,5 +1,6 @@
 <?php
 function wpdpeges_add_shortcode(){
+    wp_enqueue_style( 'wpdpeges-css', plugin_dir_url( WPDPEGES_PLUGIN_FILE ) . 'build/style-index.css' );
     add_shortcode('dpe', 'wpdpeges_html_dpe');
     add_shortcode('ges', 'wpdpeges_html_ges');
     add_shortcode('dpeges', 'wpdpeges_html_dpeges');
@@ -20,12 +21,18 @@ add_action( 'init', 'wpdpeges_add_shortcode');
 function wpdpeges_html_dpe( $atts ){
     $dpe = shortcode_atts( array(
         'value' => '',
-        'inline' => 'false'
+        'inline' => 'false',
+        'meta_key' => null
     ), $atts );
     ob_start();
     // Get template
     $shortcode = true;
-    $valueDPE = $dpe['value'];
+    if(!empty($dpe['meta_key'])){
+        global $post;
+        $valueDPE = get_post_meta(get_the_ID(), $dpe['meta_key'], true);
+    }else {
+        $valueDPE = $dpe['value'];
+    }
     $valueGES = 0;
     $displayInline = $dpe['inline'];
     $displayDPE = true;
@@ -49,13 +56,19 @@ function wpdpeges_html_dpe( $atts ){
 function wpdpeges_html_ges( $atts ){
     $ges = shortcode_atts( array(
         'value' => '',
-        'inline' => 'false'
+        'inline' => 'false',
+        'meta_key' => null
     ), $atts );
     ob_start();
     // Get template
     $shortcode = true;
     $valueDPE = 0;
-    $valueGES = $ges['value'];
+    if(!empty($ges['meta_key'])){
+        global $post;
+        $valueGES = get_post_meta(get_the_ID(), $ges['meta_key'], true);
+    }else {
+        $valueGES = $ges['value'];
+    }
     $displayInline = $ges['inline'];
     $displayDPE = false;
     $displayGES = true;
@@ -80,12 +93,23 @@ function wpdpeges_html_dpeges( $atts ){
     $args = shortcode_atts( array(
         'dpe_value' => '',
         'ges_value' => '',
-        'inline' => 'true'
+        'inline' => 'true',
+        'dpe_meta_key' => null,
+        'ges_meta_key' => null
     ), $atts );
     ob_start();
     // Get template
-    $dpe_value = $args['dpe_value'];
-    $ges_value = $args['ges_value'];
+    if(!empty($args['dpe_meta_key'])){
+        global $post;
+        $dpe_value = get_post_meta(get_the_ID(), $args['dpe_meta_key'], true);
+    }else {
+        $dpe_value = $args['dpe_value'];
+    }
+    if(!empty($args['ges_meta_key'])){
+        $ges_value = get_post_meta(get_the_ID(), $args['ges_meta_key'], true);
+    }else {
+        $ges_value = $args['ges_value'];
+    }
     $display_inline = 'true' === $args['inline'];
     include apply_filters( 'wpdpeges_shorcode_template', plugin_dir_path( __FILE__ ) . 'newdpeges-template.php', 'newdpeges' );
     $output = ob_get_clean();

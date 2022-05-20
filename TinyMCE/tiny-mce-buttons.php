@@ -9,14 +9,14 @@ function wpdpeges_tinymce_button() {
 }
 
 function wpdpeges_add_buttons( $wpdpeges_array ) {
-    $wpdpeges_array['wpdpeges'] = WPDPEGES_URL . 'TinyMCE/scripts/wpdpeges-tinymce-plugin.js';
+    $wpdpeges_array['wpdpeges'] = plugin_dir_url( WPDPEGES_PLUGIN_FILE ) . 'TinyMCE/scripts/wpdpeges-tinymce-plugin.js';
     return $wpdpeges_array;
 }
 function wpdpeges_register_buttons( $buttons ) {
-    array_push( $buttons, 'DPE', 'GES' );
+    array_push( $buttons, 'DPE', 'GES', 'DPEGES' );
     return $buttons;
 }
 function wpdpeges_tinymce_languages( $wpdpeges_locales) {
-    $wpdpeges_locales[ 'wpdpeges' ] = WPDPEGES_PATH . 'TinyMCE/tiny-mce-locale.php';
+    $wpdpeges_locales[ 'wpdpeges' ] = plugin_dir_path( WPDPEGES_PLUGIN_FILE ) . 'TinyMCE/tiny-mce-locale.php';
     return $wpdpeges_locales;
 }
