@@ -14,6 +14,10 @@
 	"editorStyle": "file:build/index.css",
 	"style": "file:build/style-index.css",
 	"attributes": {
+		"not_subject": {
+			"type": "boolean",
+			"default": false
+		},
 		"new_dpe": {
 			"type": "boolean",
 			"default": false

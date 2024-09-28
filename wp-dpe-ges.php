@@ -4,7 +4,7 @@
  * Description:       Display the DPE and GES labels of a property.
  * Requires at least: 5.8
  * Requires PHP:      7.0
- * Version:           1.5
+ * Version:           1.6
  * Author:            Sébastien Renaudeau
  * Author URI: 		  https://www.renaudeau.fr
  * License:           GPL-2.0-or-later

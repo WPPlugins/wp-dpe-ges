@@ -16,7 +16,9 @@ if( $displayInline ) {
     <?php
     // DPE
     if ($displayDPE):
-        if( empty($valueDPE) ):
+        if( $notSubject ):
+            $classBlank = ' dpeges-not-subject-active';
+        elseif( empty($valueDPE) ):
             $classBlank = ' dpe-blank-active';
         endif;
         $lettre_dpe = '';
@@ -62,6 +64,9 @@ if( $displayInline ) {
                     <span class="dpe-blank-title"><?php _e('DPE blank', 'wpdpeges'); ?></span>
                     <span class="dpe-blank-legend"><?php _e('Non-usable consumption', 'wpdpeges'); ?></span>
                 </div>
+                <div class="dpe-not-subject">
+                    <span class="dpe-not-subject-title"><?php _e( 'Not subject to diagnostic', 'wpdpeges' ); ?></span>
+                </div>
             </figure>
         </div>
     <?php endif; ?>
@@ -69,7 +74,9 @@ if( $displayInline ) {
     <?php 
     // GES
     if ( $displayGES ):
-        if( empty($valueGES) ):
+        if( $notSubject ):
+            $classBlank = ' dpeges-not-subject-active';
+        elseif( empty($valueGES) ):
             $classBlank = ' ges-blank-active';
         endif;
         $lettre_ges = '';
@@ -116,6 +123,9 @@ if( $displayInline ) {
             <div class="ges-blank">
                 <span class="ges-blank-title"><?php _e('GES blank', 'wpdpeges'); ?></span>
                 <span class="ges-blank-legend"><?php _e('Non-usable consumption', 'wpdpeges'); ?></span>
+            </div>
+            <div class="ges-not-subject">
+                <span class="ges-not-subject-title"><?php _e( 'Not subject to diagnostic', 'wpdpeges' ); ?></span>
             </div>
         </figure>
     </div>

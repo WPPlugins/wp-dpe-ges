@@ -6,13 +6,14 @@ export default class Preview extends Component {
   render() {
 
     if( this.props.attributes ){
-        var { dpe_value, ges_value, display_inline, display_dpe, display_ges } = this.props.attributes
+        var { dpe_value, ges_value, not_subject, display_inline, display_dpe, display_ges } = this.props.attributes
     }else{
-        var { dpe_value, ges_value, display_inline, display_dpe, display_ges } = this.props
+        var { dpe_value, ges_value, not_subject, display_inline, display_dpe, display_ges } = this.props
     }
     
     const dpeBlankDisplay = dpe_value ? '' : ' dpe-blank-active';
     const gesBlankDisplay = ges_value ? '' : ' ges-blank-active';
+    const dpegesNotSubject = not_subject ? ' dpeges-not-subject-active' : '';
     const Dpe = dpe_value;
     const Ges = ges_value;
     const DpeGesInline = display_inline ? ' dpe-ges-inline' : '';
@@ -27,7 +28,7 @@ export default class Preview extends Component {
         }else if (Dpe < 451 || Dpe == 'F'){ lettre_dpe = 'F';
         }else if (Dpe >= 451 || Dpe == 'G'){ lettre_dpe = 'G';
         };
-        var dpeClass = 'dpe ' + dpeBlankDisplay;
+        var dpeClass = 'dpe ' + dpeBlankDisplay + dpegesNotSubject;
         var dpeContainerClass = 'diagnostic-number-container number' + lettre_dpe;
 
         var output_dpe = (
@@ -54,9 +55,12 @@ export default class Preview extends Component {
                         <span>{ __( 'High energy housing', 'wpdpeges' ) }</span>
                     </div>
                     <div className="dpe-blank">
-                    <span className="dpe-blank-title">{ __( 'DPE blank', 'wpdpeges' ) }</span>
-                    <span className="dpe-blank-legend">{ __( 'Non-usable consumption', 'wpdpeges' ) }</span>
-                </div>
+                        <span className="dpe-blank-title">{ __( 'DPE blank', 'wpdpeges' ) }</span>
+                        <span className="dpe-blank-legend">{ __( 'Non-usable consumption', 'wpdpeges' ) }</span>
+                    </div>
+                    <div className="dpe-not-subject">
+                        <span className="dpe-not-subject-title">{ __( 'Not subject to diagnostic', 'wpdpeges' ) }</span>
+                    </div>
                 </figure>
             </div>
         );
@@ -72,7 +76,7 @@ export default class Preview extends Component {
         }else if(Ges < 81 || Ges == 'F'){ lettre_ges = 'F';
         }else if(Ges >= 81 || Ges == 'G'){ lettre_ges = 'G';
         };
-        var gesClass = 'ges ' + gesBlankDisplay;
+        var gesClass = 'ges ' + gesBlankDisplay + dpegesNotSubject;
         var gesContainerClass = 'emission-number-container number' + lettre_ges;
         var output_ges = (
             <div className={gesClass}>

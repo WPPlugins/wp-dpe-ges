@@ -17,9 +17,11 @@ display: inline-block;
 margin-right: 50px;
 }
 .dpe .dpe-title, .ges .ges-title {
-font-size: 19px;
+font-size: 17px;
 text-align: left;
 text-transform: uppercase;
+display: inline-block;
+max-width: 270px;
 }
 .dpe .diagnostic, .ges .emission {
 margin: 0;
@@ -466,13 +468,14 @@ border-right-color: #a74dec;
 .ges .emission-ges .numberG .emission-number:after {
 border-right-color: #8918de;
 }
-.dpe-blank, .ges-blank {
+.dpe-blank, .ges-blank, .dpe-not-subject {
 display: none;
 }
 .dpe-blank-active .diagnostic-scale, .ges-blank-active .emission-scale {
 display: none;
 }
-.dpe-blank-active .dpe-blank, .ges-blank-active .ges-blank {
+.dpe-blank-active .dpe-blank, .ges-blank-active .ges-blank,
+.dpeges-not-subject-active .dpe-not-subject, .dpeges-not-subject-active .ges-not-subject {
 display: flex;
 position: absolute;
 top: 0;
@@ -485,7 +488,7 @@ align-items: center;
 justify-content: center;
 flex-direction: column;
 }
-.dpe-blank-title, .ges-blank-title {
+.dpe-blank-title, .ges-blank-title, .dpe-not-subject-title, .ges-not-subject-title {
 font-size: 20px;
 font-weight: bold;
 }
@@ -494,14 +497,26 @@ font-size: 18px;
 font-weight: bold;
 text-align: center;
 }
+.dpeges-not-subject-active .dpe-blank, 
+.dpeges-not-subject-active .ges-blank,
+.dpeges-not-subject-active.newges {
+  display: none;
+}
 
 /****************************************************************
  NEW DPE-GES Presentation 
 *****************************************************************/
+.diagnostic *, .diagnostic *::before, .diagnostic *::after {
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+}
 .energyDiagnosticContainer_inline *, .energyDiagnosticContainer_inline *::before, .energyDiagnosticContainer_inline *::after,
 .energyDiagnosticContainer *, .energyDiagnosticContainer *::before, .energyDiagnosticContainer *::after {
   font-family: "Open Sans", sans-serif;
   box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
 }
 .newdpe .dpe-title {
   display: inline-block;
@@ -564,6 +579,7 @@ text-align: center;
 
 .newdpe .diagnostic-legend-top {
   font-size: 12px;
+  line-height: 20px;
   color: #339a33;
 }
 .newdpe .diagnostic-legend-bottom {

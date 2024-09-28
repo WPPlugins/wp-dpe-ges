@@ -8,7 +8,7 @@ export default class Inspector extends Component {
     
 
   render() {
-		const { attributes: { dpe_value, ges_value, new_dpe, display_dpe, display_ges, display_inline }, setAttributes } = this.props
+		const { attributes: { dpe_value, ges_value, not_subject, new_dpe, display_dpe, display_ges, display_inline }, setAttributes } = this.props
     return (
         <InspectorControls key="setting">
             <PanelBody title={ __( 'DPE-GES Values', 'wpdpeges' ) }>
@@ -28,6 +28,11 @@ export default class Inspector extends Component {
                 />
             </PanelBody>
             <PanelBody title={ __( 'Display', 'wpdpeges' ) }>
+                <ToggleControl
+                    label={ __( 'Not subject', 'wpdpeges' ) }
+                    checked={ not_subject }
+                    onChange={ () => setAttributes( { not_subject: ! not_subject } ) }
+                />
                 <ToggleControl
                     label={ __( 'New DPE', 'wpdpeges' ) }
                     checked={ new_dpe }

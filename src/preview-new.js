@@ -6,9 +6,9 @@ export default class PreviewNew extends Component {
   render() {
 
     if( this.props.attributes ){
-        var { dpe_value, ges_value, display_inline, display_dpe, display_ges } = this.props.attributes
+        var { dpe_value, ges_value, not_subject, display_inline, display_dpe, display_ges } = this.props.attributes
     }else{
-        var { dpe_value, ges_value, display_inline, display_dpe, display_ges } = this.props
+        var { dpe_value, ges_value, not_subject, display_inline, display_dpe, display_ges } = this.props
     }
     if( dpe_value !== "" && dpe_value !== undefined ){
         dpe_value = dpe_value.replace(',','.');
@@ -23,6 +23,8 @@ export default class PreviewNew extends Component {
         
     const dpeBlankDisplay = dpe_value ? '' : ' dpe-blank-active';
     const gesBlankDisplay = ges_value ? '' : ' ges-blank-active';
+
+    const dpegesNotSubject = not_subject ? ' dpeges-not-subject-active' : '';
 
     const Dpe = dpe_value;
     const Ges = ges_value;
@@ -53,10 +55,10 @@ export default class PreviewNew extends Component {
     if( lettre_ges > lettre_dpe ){
         lettre_dpe = lettre_ges;
     }
-    var dpeClass = 'newdpe ' + dpeBlankDisplay;
+    var dpeClass = 'newdpe ' + dpeBlankDisplay + dpegesNotSubject;
     var dpeContainerClass = 'diagnostic-scale number' + lettre_dpe;
     var dpeDiagramContainerClass = 'diagnostic-diagram number' + lettre_dpe;
-    var gesClass = 'newges ' + gesBlankDisplay;
+    var gesClass = 'newges ' + gesBlankDisplay + dpegesNotSubject;
     var gesContainerClass = 'emission-scale  number' + lettre_ges;
     var gesDiagramContainerClass = 'emission-diagram number' + lettre_ges;
 
@@ -91,6 +93,9 @@ export default class PreviewNew extends Component {
                     <div className="dpe-blank">
                         <span className="dpe-blank-title">{ __( 'DPE blank', 'wpdpeges' ) }</span>
                         <span className="dpe-blank-legend">{ __( 'Non-usable consumption', 'wpdpeges' ) }</span>
+                    </div>
+                    <div className="dpe-not-subject">
+                        <span className="dpe-not-subject-title">{ __( 'Not subject to diagnostic', 'wpdpeges' ) }</span>
                     </div>
                 </figure>
             </div>

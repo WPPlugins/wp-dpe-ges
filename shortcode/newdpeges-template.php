@@ -1,34 +1,10 @@
 <?php
 $dpeBlankDisplay = $dpe_value ? '' : ' dpe-blank-active';
 $gesBlankDisplay = $ges_value ? '' : ' ges-blank-active';
+$dpeBlankDisplay = $notSubject ?' dpeges-not-subject-active' : '';
+$gesBlankDisplay = $notSubject ?' dpeges-not-subject-active' : '';
+
 $DpeGesInline = $display_inline ? 'energyDiagnosticContainer_inline' : 'energyDiagnosticContainer';
-$lettre_dpe = '';
-$lettre_ges = '';
-$dpe_value = str_replace(',','.',$dpe_value);
-$ges_value = str_replace(',','.',$ges_value);
-
-if ( (is_numeric($dpe_value) && $dpe_value < 70) || (is_string($dpe_value) && strtoupper($dpe_value) == 'A') ) { $lettre_dpe = 'A';
-}else if ( (is_numeric($dpe_value) && $dpe_value < 110) || (is_string($dpe_value) && strtoupper($dpe_value) == 'B') ){ $lettre_dpe = 'B';
-}else if ( (is_numeric($dpe_value) && $dpe_value < 180) || (is_string($dpe_value) && strtoupper($dpe_value) == 'C') ){ $lettre_dpe = 'C';
-}else if ( (is_numeric($dpe_value) && $dpe_value < 250) || (is_string($dpe_value) && strtoupper($dpe_value) == 'D') ){ $lettre_dpe = 'D';
-}else if ( (is_numeric($dpe_value) && $dpe_value < 330) || (is_string($dpe_value) && strtoupper($dpe_value) == 'E') ){ $lettre_dpe = 'E';
-}else if ( (is_numeric($dpe_value) && $dpe_value < 420) || (is_string($dpe_value) && strtoupper($dpe_value) == 'F') ){ $lettre_dpe = 'F';
-}else if ( (is_numeric($dpe_value) && $dpe_value >= 420) || (is_string($dpe_value) && strtoupper($dpe_value) == 'G') ){ $lettre_dpe = 'G';
-};
-
-if ( (is_numeric($ges_value) && $ges_value < 6) || (is_string($ges_value) && strtoupper($ges_value) == 'A') ) { $lettre_ges = 'A';
-}else if( (is_numeric($ges_value) && $ges_value < 11) || (is_string($ges_value) && strtoupper($ges_value) == 'B') ){ $lettre_ges = 'B';
-}else if( (is_numeric($ges_value) && $ges_value < 30) || (is_string($ges_value) && strtoupper($ges_value) == 'C') ){ $lettre_ges = 'C';
-}else if( (is_numeric($ges_value) && $ges_value < 50) || (is_string($ges_value) && strtoupper($ges_value) == 'D') ){ $lettre_ges = 'D';
-}else if( (is_numeric($ges_value) && $ges_value < 70) || (is_string($ges_value) && strtoupper($ges_value) == 'E') ){ $lettre_ges = 'E';
-}else if( (is_numeric($ges_value) && $ges_value < 100) || (is_string($ges_value) && strtoupper($ges_value) == 'F') ){ $lettre_ges = 'F';
-}else if( (is_numeric($ges_value) && $ges_value >= 100) || (is_string($ges_value) && strtoupper($ges_value) == 'G') ){ $lettre_ges = 'G';
-};
-
-$comparer_lettre = ['' => 0, 'A' => 1, 'B' => 2, 'C' => 3, 'D' => 4, 'E' => 5, 'F' => 6, 'G' => 7];
-if( $comparer_lettre[$lettre_ges] > $comparer_lettre[$lettre_dpe] ){
-    $lettre_dpe = $lettre_ges;
-}
 
 $dpeClass = 'newdpe ' . $dpeBlankDisplay;
 $dpeContainerClass = 'diagnostic-scale number' . $lettre_dpe;
@@ -68,6 +44,9 @@ $gesDiagramContainerClass = 'emission-diagram number' . $lettre_ges;
             <div class="dpe-blank">
                 <span class="dpe-blank-title"><?php _e( 'DPE blank', 'wpdpeges' ); ?></span>
                 <span class="dpe-blank-legend"><?php _e( 'Non-usable consumption', 'wpdpeges' ); ?></span>
+            </div>
+            <div class="dpe-not-subject">
+                <span class="dpe-not-subject-title"><?php _e( 'Not subject to diagnostic', 'wpdpeges' ); ?></span>
             </div>
         </figure>
     </div>
