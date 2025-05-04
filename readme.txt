@@ -2,8 +2,8 @@
 Contributors: sebastienrenaudeau
 Tags: dpe, ges, diagnostic, energétique, émissions gaz effet de serre
 Requires at least: 5.8
-Tested up to: 6.6.2
-Stable tag: 1.6
+Tested up to: 6.8.1
+Stable tag: 1.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 

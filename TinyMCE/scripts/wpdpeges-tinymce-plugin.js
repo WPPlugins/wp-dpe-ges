@@ -153,7 +153,7 @@
                         var ges = e.data['gesvalue'];
                         var metaDPEvalue = e.data['metaDPEvalue'];
                         var metaGESvalue = e.data['metaGESvalue'];
-                        if( metaDPEvalue != null || metaGESvalue != null){
+                        if( metaDPEvalue != '' || metaGESvalue != ''){
                             shortcode = '[dpeges dpe_meta_key="' + metaDPEvalue + '" ges_meta_key="' + metaGESvalue + '" inline="' + inline + '"/]';
                         }else{
                             shortcode = '[dpeges dpe_value="' + dpe + '" ges_value="' + ges + '" inline="' + inline + '"/]';
@@ -188,7 +188,7 @@
             return {
                 longname : 'DPE/GES Buttons',
                 author : 'Sébastien Renaudeau',
-                authorurl : 'http://www.renaudeau.fr',
+                authorurl : 'https://www.renaudeau.fr',
                 version : "1.0"
             };
         }

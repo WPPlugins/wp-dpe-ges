@@ -28,11 +28,22 @@ function wpdpeges_html_dpe( $atts ){
     ob_start();
     // Get template
     $shortcode = true;
-    if(!empty($dpe['meta_key'])){
+    $meta_key = sanitize_key( $dpe['meta_key'] );
+    if(!empty($meta_key)){
         global $post;
-        $valueDPE = get_post_meta(get_the_ID(), $dpe['meta_key'], true);
+        $valueDPE = get_post_meta(get_the_ID(), $meta_key, true);
     }else {
         $valueDPE = $dpe['value'];
+    }
+    if (preg_match('/^[A-G]$/', $valueDPE)) {
+        // $valueDPE is a character between A and G
+        $isCharacter = true;
+    } elseif (preg_match('/^\d+(\.\d+)?$/', $valueDPE)) {
+        // $valueDPE is a numeric value (integer or decimal)
+        $isNumeric = true;
+    } else {
+        // $valueDPE is neither a valid character nor a numeric value
+        $valueDPE = '';
     }
     $valueGES = 0;
     $notSubject = ($dpe['not_subject']==="true") ? true : false;
@@ -66,11 +77,22 @@ function wpdpeges_html_ges( $atts ){
     // Get template
     $shortcode = true;
     $valueDPE = 0;
-    if(!empty($ges['meta_key'])){
+    $meta_key = sanitize_key( $ges['meta_key'] );
+    if(!empty($meta_key)){
         global $post;
-        $valueGES = get_post_meta(get_the_ID(), $ges['meta_key'], true);
+        $valueGES = get_post_meta(get_the_ID(), $meta_key, true);
     }else {
         $valueGES = $ges['value'];
+    }
+    if (preg_match('/^[A-G]$/', $valueGES)) {
+        // $valueGES is a character between A and G
+        $isCharacter = true;
+    } elseif (preg_match('/^\d+(\.\d+)?$/', $valueGES)) {
+        // $valueGES is a numeric value (integer or decimal)
+        $isNumeric = true;
+    } else {
+        // $valueGES is neither a valid character nor a numeric value
+        $valueGES = '';
     }
     $notSubject = ($ges['not_subject']==="true") ? true : false;
     $displayInline = ($ges['inline']==="true") ? true : false;
@@ -130,10 +152,30 @@ function wpdpeges_html_dpeges( $atts ){
     }else {
         $dpe_value = $args['dpe_value'];
     }
+    if (preg_match('/^[A-G]$/', $dpe_value)) {
+        // $dpe_value is a character between A and G
+        $isCharacter = true;
+    } elseif (preg_match('/^\d+(\.\d+)?$/', $dpe_value)) {
+        // $dpe_value is a numeric value (integer or decimal)
+        $isNumeric = true;
+    } else {
+        // $dpe_value is neither a valid character nor a numeric value
+        $dpe_value = '';
+    }
     if(!empty($args['ges_meta_key'])){
         $ges_value = get_post_meta(get_the_ID(), $args['ges_meta_key'], true);
     }else {
         $ges_value = $args['ges_value'];
+    }
+    if (preg_match('/^[A-G]$/', $ges_value)) {
+        // $ges_value is a character between A and G
+        $isCharacter = true;
+    } elseif (preg_match('/^\d+(\.\d+)?$/', $ges_value)) {
+        // $ges_value is a numeric value (integer or decimal)
+        $isNumeric = true;
+    } else {
+        // $ges_value is neither a valid character nor a numeric value
+        $ges_value = '';
     }
     if( $args['not_subject'] === "true" ){
         $notSubject = true;
@@ -174,6 +216,7 @@ function wpdpeges_html_dpeges( $atts ){
 *  wpdpeges_etiquette
 *
 *  Cette fonction retourne la valeur en lettre pour le DPE et le GES
+*  Source : https://www.ecologie.gouv.fr/sites/default/files/documents/Arrete-DPE-petites-surfaces_240208.pdf
 *
 *  @type	function
 *  @date	15/09/2024
@@ -236,7 +279,7 @@ function wpdpeges_etiquette( $dpe, $ges, $surface = 40, $altitude = 100, $zone_c
             $lettre_dpe = "E";
         elseif( $dpe < $seuils[10] && $ges < $seuils[11] ):
             $lettre_dpe = "F";
-        elseif( $dpe > $seuils[10] || $ges > $seuils[11] ):
+        elseif( $dpe >= $seuils[10] || $ges >= $seuils[11] ):
             $lettre_dpe = "G";
         endif;
     else:
@@ -257,7 +300,7 @@ function wpdpeges_etiquette( $dpe, $ges, $surface = 40, $altitude = 100, $zone_c
             $lettre_ges = "E";
         elseif( $ges < $seuils[11] ):
             $lettre_ges = "F";
-        elseif( $ges > $seuils[11] ):
+        elseif( $ges >= $seuils[11] ):
             $lettre_ges = "G";
         endif;
     else:
