@@ -3,7 +3,7 @@ Contributors: sebastienrenaudeau
 Tags: dpe, ges, diagnostic, energétique, émissions gaz effet de serre
 Requires at least: 5.8
 Tested up to: 6.8.1
-Stable tag: 1.7
+Stable tag: 1.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -48,6 +48,16 @@ Vous pouvez créer un bloc DPE-GES depuis le nouvel éditeur Gutenberg encore pl
 6. Une valeur vide affichera un DPE ou GES vierge
 
 == Changelog ==
+= 1.8 =
+* Correction valeur GES pour la lettre D à 50 au lieu de 55 (merci à @paulherzlich)
+
+= 1.7 =
+* Corrections de sécurité
+* Testé avec WP 6.8.1
+* Correction erreur dans l'éditeur classique
+* Correction erreur GES
+* Correction pour les valeurs DPE 420 et GES 100
+
 = 1.6 =
 * Ajout du paramètre "not_subject" pour les biens non soumis au diagnostic
 * Ajout des paramètres "date_diagnostic" et "date_diagnostic_meta_key"

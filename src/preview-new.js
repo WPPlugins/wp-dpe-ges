@@ -46,7 +46,7 @@ export default class PreviewNew extends Component {
         if (Ges < 6 || Ges.toUpperCase() == 'A') { lettre_ges = 'A';
         }else if(Ges < 11 || Ges.toUpperCase() == 'B'){ lettre_ges = 'B';
         }else if(Ges < 30 || Ges.toUpperCase() == 'C'){ lettre_ges = 'C';
-        }else if(Ges < 55 || Ges.toUpperCase() == 'D'){ lettre_ges = 'D';
+        }else if(Ges < 50 || Ges.toUpperCase() == 'D'){ lettre_ges = 'D';
         }else if(Ges < 70 || Ges.toUpperCase() == 'E'){ lettre_ges = 'E';
         }else if(Ges < 100 || Ges.toUpperCase() == 'F'){ lettre_ges = 'F';
         }else if(Ges >= 100 || Ges.toUpperCase() == 'G'){ lettre_ges = 'G';
