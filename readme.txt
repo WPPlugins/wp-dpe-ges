@@ -2,8 +2,8 @@
 Contributors: sebastienrenaudeau
 Tags: dpe, ges, diagnostic, energétique, émissions gaz effet de serre
 Requires at least: 5.8
-Tested up to: 6.8.1
-Stable tag: 1.8
+Tested up to: 7.1.5
+Stable tag: 1.9.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -15,11 +15,20 @@ Ajoutez en toute décontraction le rapport énergétique DPE et GES d'un bien im
 
 Le résultat est entièrement généré en html/css, aucun javascript inutile, et offre un rendu idéal !
 
-** NOUVEAUTÉ 2024**
-L'extension prend en compte les nouveaux seuils pour les biens dont la surface est inférieure à 40m² et les biens situés au-dessus de 800 mètres d'altitude en zone climatique H1b, H1c et H2d.
+** COEFFICIENT ÉLECTRICITÉ 2026 **
+Depuis le 1er janvier 2026, le facteur de conversion de l'électricité est passé de 2,3 à 1,9. Les seuils des lettres A à G ne changent pas. Saisissez l'énergie primaire déjà indiquée sur le DPE, ou sur l'attestation ADEME si l'étiquette a été mise à jour. Le plugin ne recalcule pas ce coefficient : il manque la part d'électricité du logement.
 
-Shortcode unique : l'ajout de la date du diagnostique en paramètre du shortcode [dpeges] permet de gérer l'affichage de l'ancien format si la date est inférieure au 01/07/2021. ^
-Attention la date doit être au format anglais, vous pouver utiliser le filtre 'wpdpeges_date_diagnostic' pour convertir votre format de date en anglais.
+** PETITES SURFACES ET ALTITUDE **
+Les seuils des logements de 40 m² ou moins, et ceux situés à 800 m ou plus en zone H1b, H1c ou H2d, sont appliqués dès que la surface, l'altitude et la zone sont renseignées. Sans surface, le barème des logements de plus de 40 m² est utilisé.
+
+** DÉPENSES ANNUELLES **
+Le shortcode et le bloc peuvent afficher la mention obligatoire des annonces : fourchette de coût et année de référence des prix. Les montants sont ceux du DPE, ils ne sont pas recalculés. La phrase complète reste visible sous la barre.
+
+** GÉORISQUES **
+La mention des risques, avec le lien vers georisques.gouv.fr, s'ajoute avec `georisques="true"` sur le shortcode, ou avec l'interrupteur du bloc. Elle n'est pas affichée tant qu'elle n'est pas demandée.
+
+Shortcode unique : l'ajout de la date du diagnostic en paramètre du shortcode [dpeges] affiche l'ancien format si la date est valable et antérieure au 01/07/2021.
+La date est acceptée au format AAAA-MM-JJ ou JJ/MM/AAAA. Une date illisible reste sur le barème en vigueur. Le filtre `wpdpeges_date_diagnostic` permet encore de convertir un format propre au site. Une meta se passe avec `date_diagnostic_meta_key`, pas dans `date_diagnostic`.
 
 **NOUVEAU DPE 2021**
 Cette extension prend en charge l'affichage des nouvelles étiquettes DPE 2021.
@@ -35,7 +44,7 @@ Vous pouvez créer un bloc DPE-GES depuis le nouvel éditeur Gutenberg encore pl
 3. Cliquez sur le bouton Installer et activer de l'extension
 
 = Méthode FTP =
-1. Téléchargez le dossier complet `wpdpeges` dans le répertoire `/wp-content/plugins/`
+1. Téléchargez le dossier complet `wp-dpe-ges` dans le répertoire `/wp-content/plugins/`
 2. Activez l'extension depuis le menu 'Extension' dans WordPress
 
 == Screenshots ==
@@ -48,6 +57,24 @@ Vous pouvez créer un bloc DPE-GES depuis le nouvel éditeur Gutenberg encore pl
 6. Une valeur vide affichera un DPE ou GES vierge
 
 == Changelog ==
+= 1.9.3 =
+* La fourchette de dépenses s'affiche sur une barre, et la phrase réglementaire reste visible en dessous
+* Le barème annonce la lettre et la valeur aux lecteurs d'écran
+* Unités écrites kWh et kg CO2eq
+* La feuille de style n'est chargée que lorsque le shortcode ou le bloc est affiché
+* Mention Géorisques en option
+* Exemple de date du diagnostic corrigé dans les réglages
+
+= 1.9 =
+* Classement aligné sur l'arrêté du 25 mars 2024 : double seuil, plancher entier, interpolation des surfaces décimales y compris au-dessus de 800 m
+* Le coefficient électrique 1,9 du 1er janvier 2026 est documenté : les seuils A à G ne changent pas
+* Étiquette vierge de nouveau visible quand le bien est soumis au diagnostic
+* Mention « Passoire énergétique » pour les classes F et G
+* Fourchette des dépenses annuelles d'énergie et année de référence des prix
+* Bloc Gutenberg calculé avec les mêmes règles que le shortcode (surface, altitude, zone, date, coûts)
+* Virgule décimale, valeur 0 et lettres minuscules acceptées
+* Une date de diagnostic illisible ne bascule plus vers l'ancien barème
+
 = 1.8 =
 * Correction valeur GES pour la lettre D à 50 au lieu de 55 (merci à @paulherzlich)
 

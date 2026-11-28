@@ -117,13 +117,13 @@
                                 label: ed.getLang('wpdpeges_tinymce_plugin.DPEvalue'),
                                 name: 'dpevalue',
                                 type: 'textbox',
-                                value: '1'
+                                value: ''
                             },
                             {
                                 label: ed.getLang('wpdpeges_tinymce_plugin.GESvalue'),
                                 name: 'gesvalue',
                                 type: 'textbox',
-                                value: '1'
+                                value: ''
                             },
                             {
                                 label: ed.getLang('wpdpeges_tinymce_plugin.metaDPEvalue'),
@@ -137,6 +137,48 @@
                                 type: 'textbox',
                                 value: ''
                             },
+                            {
+                                label: ed.getLang('wpdpeges_tinymce_plugin.surface'),
+                                name: 'surface',
+                                type: 'textbox',
+                                value: ''
+                            },
+                            {
+                                label: ed.getLang('wpdpeges_tinymce_plugin.altitude'),
+                                name: 'altitude',
+                                type: 'textbox',
+                                value: ''
+                            },
+                            {
+                                label: ed.getLang('wpdpeges_tinymce_plugin.zone'),
+                                name: 'zone',
+                                type: 'textbox',
+                                value: ''
+                            },
+                            {
+                                label: ed.getLang('wpdpeges_tinymce_plugin.date'),
+                                name: 'date',
+                                type: 'textbox',
+                                value: ''
+                            },
+                            {
+                                label: ed.getLang('wpdpeges_tinymce_plugin.coutMin'),
+                                name: 'coutMin',
+                                type: 'textbox',
+                                value: ''
+                            },
+                            {
+                                label: ed.getLang('wpdpeges_tinymce_plugin.coutMax'),
+                                name: 'coutMax',
+                                type: 'textbox',
+                                value: ''
+                            },
+                            {
+                                label: ed.getLang('wpdpeges_tinymce_plugin.annee'),
+                                name: 'annee',
+                                type: 'textbox',
+                                value: ''
+                            },
 	                    {
 	                        label: ed.getLang('wpdpeges_tinymce_plugin.displayInline'),
 	                        name: 'inline',
@@ -145,19 +187,59 @@
 	                            {text: ed.getLang('wpdpeges_tinymce_plugin.yes'), value: 'true'},
 	                            {text: ed.getLang('wpdpeges_tinymce_plugin.no'), value: 'false'}
 	                        ]
+	                    },
+	                    {
+	                        label: ed.getLang('wpdpeges_tinymce_plugin.georisques'),
+	                        name: 'georisques',
+	                        type: 'listbox',
+	                        values: [
+	                            {text: ed.getLang('wpdpeges_tinymce_plugin.no'), value: 'false'},
+	                            {text: ed.getLang('wpdpeges_tinymce_plugin.yes'), value: 'true'}
+	                        ]
+	                    },
+	                    {
+	                        label: ed.getLang('wpdpeges_tinymce_plugin.notSubject'),
+	                        name: 'notSubject',
+	                        type: 'listbox',
+	                        values: [
+	                            {text: ed.getLang('wpdpeges_tinymce_plugin.no'), value: 'false'},
+	                            {text: ed.getLang('wpdpeges_tinymce_plugin.yes'), value: 'true'}
+	                        ]
 	                    }
                     ],
                     onsubmit: function (e) {
-                        var inline = e.data['inline'];
-                        var dpe = e.data['dpevalue'];
-                        var ges = e.data['gesvalue'];
-                        var metaDPEvalue = e.data['metaDPEvalue'];
-                        var metaGESvalue = e.data['metaGESvalue'];
-                        if( metaDPEvalue != '' || metaGESvalue != ''){
-                            shortcode = '[dpeges dpe_meta_key="' + metaDPEvalue + '" ges_meta_key="' + metaGESvalue + '" inline="' + inline + '"/]';
-                        }else{
-                            shortcode = '[dpeges dpe_value="' + dpe + '" ges_value="' + ges + '" inline="' + inline + '"/]';
+                        function attr(name, value) {
+                            if (value === undefined || value === null || value === '') {
+                                return '';
+                            }
+                            return ' ' + name + '="' + String(value).replace(/"/g, '') + '"';
                         }
+                        var inline = e.data['inline'] || 'true';
+                        var shortcode = '[dpeges inline="' + inline + '"';
+                        if (e.data['metaDPEvalue']) {
+                            shortcode += attr('dpe_meta_key', e.data['metaDPEvalue']);
+                        } else {
+                            shortcode += attr('dpe_value', e.data['dpevalue']);
+                        }
+                        if (e.data['metaGESvalue']) {
+                            shortcode += attr('ges_meta_key', e.data['metaGESvalue']);
+                        } else {
+                            shortcode += attr('ges_value', e.data['gesvalue']);
+                        }
+                        shortcode += attr('surface_value', e.data['surface']);
+                        shortcode += attr('altitude_value', e.data['altitude']);
+                        shortcode += attr('zone_climatique_value', e.data['zone']);
+                        shortcode += attr('date_diagnostic', e.data['date']);
+                        shortcode += attr('cout_min', e.data['coutMin']);
+                        shortcode += attr('cout_max', e.data['coutMax']);
+                        shortcode += attr('annee_reference', e.data['annee']);
+                        if (e.data['notSubject'] === 'true') {
+                            shortcode += ' not_subject="true"';
+                        }
+                        if (e.data['georisques'] === 'true') {
+                            shortcode += ' georisques="true"';
+                        }
+                        shortcode += ']';
                         ed.execCommand('mceInsertContent', 0, shortcode);
                     }
                 });

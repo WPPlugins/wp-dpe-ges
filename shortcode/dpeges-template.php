@@ -11,39 +11,42 @@ if( $displayInline ) {
 }
 ?>
 <?php if( ! $shortcode ): ?>
-<div class="<?php echo esc_html($class); ?>">
+<div class="<?php echo esc_attr($class); ?>">
 <?php endif; ?>
     <?php
     // DPE
     if ($displayDPE):
+        $classBlank = '';
         if( $notSubject ):
             $classBlank = ' dpeges-not-subject-active';
-        elseif( empty($valueDPE) ):
+        elseif( '' === $valueDPE || null === $valueDPE ):
             $classBlank = ' dpe-blank-active';
         endif;
         $lettre_dpe = '';
-        if($valueDPE == 'A'): $lettre_dpe = 'A';
-        elseif($valueDPE == 'B'): $lettre_dpe = 'B';
-        elseif($valueDPE == 'C'): $lettre_dpe = 'C';
-        elseif($valueDPE == 'D'): $lettre_dpe = 'D';
-        elseif($valueDPE == 'E'): $lettre_dpe = 'E';
-        elseif($valueDPE == 'F'): $lettre_dpe = 'F';
-        elseif($valueDPE == 'G'): $lettre_dpe = 'G';
-        elseif($valueDPE <= 50): $lettre_dpe = 'A';
-        elseif($valueDPE <= 90): $lettre_dpe = 'B';
-        elseif($valueDPE <= 150): $lettre_dpe = 'C';
-        elseif($valueDPE <= 230): $lettre_dpe = 'D';
-        elseif($valueDPE <= 330): $lettre_dpe = 'E';
-        elseif($valueDPE <= 450): $lettre_dpe = 'F';
-        elseif($valueDPE > 450): $lettre_dpe = 'G';
+        if ( is_numeric( $valueDPE ) ):
+            if($valueDPE <= 50): $lettre_dpe = 'A';
+            elseif($valueDPE <= 90): $lettre_dpe = 'B';
+            elseif($valueDPE <= 150): $lettre_dpe = 'C';
+            elseif($valueDPE <= 230): $lettre_dpe = 'D';
+            elseif($valueDPE <= 330): $lettre_dpe = 'E';
+            elseif($valueDPE <= 450): $lettre_dpe = 'F';
+            else: $lettre_dpe = 'G';
+            endif;
+        elseif ( is_string( $valueDPE ) && preg_match( '/^[A-G]$/', $valueDPE ) ):
+            $lettre_dpe = $valueDPE;
         endif;
         ?>
-        <div class="dpe<?php echo esc_html($classSC.$classBlank); ?>">
-            <span class="title"><?php esc_html_e('Energy performance diagnostic', 'wpdpeges'); ?></span>
+        <div class="dpe<?php echo esc_attr($classSC.$classBlank); ?>">
+            <span class="dpe-title"><?php esc_html_e('Energy performance diagnostic', 'wpdpeges'); ?></span>
+            <?php
+            if ( ! $notSubject && '' !== $valueDPE && null !== $valueDPE ) {
+                echo wpdpeges_sr_measure( $lettre_dpe, $valueDPE, __( 'kWhEP/m².year', 'wpdpeges' ) );
+            }
+            ?>
             <figure class="diagnostic diagnostic-dpe">
                 <figcaption class="diagnostic-title hidden"><?php esc_html_e('Energy performance diagnostic', 'wpdpeges'); ?></figcaption>
                 <div class="diagnostic-container" aria-hidden="true">
-                    <div class="diagnostic-legend"><span><?php esc_html_e('Efficient housing', 'wpdpeges'); ?></span> <span><abbr title="<?php esc_html_e('Primary Energy Unit', 'wpdpeges'); ?>"><?php esc_html_e('KWhep / m².year', 'wpdpeges'); ?></abbr></span></div>
+                    <div class="diagnostic-legend"><span><?php esc_html_e('Efficient housing', 'wpdpeges'); ?></span> <span><abbr title="<?php esc_html_e('Primary Energy Unit', 'wpdpeges'); ?>"><?php esc_html_e('kWhEP/m².year', 'wpdpeges'); ?></abbr></span></div>
                     <div class="diagnostic-diagram">
                         <div class="diagnostic-line line-a"><span class="diagnostic-value"><?php esc_html_e('≤ 50', 'wpdpeges'); ?></span><span class="diagnostic-letter letter-a">A</span></div>
                         <div class="diagnostic-line line-b"><span class="diagnostic-value"><?php esc_html_e('51 to 90', 'wpdpeges'); ?></span><span class="diagnostic-letter letter-b">B</span></div>
@@ -55,7 +58,7 @@ if( $displayInline ) {
                     </div>
                     <div class="diagnostic-scale">
                         <span class="diagnostic-number-container number<?php echo esc_html($lettre_dpe); ?>">
-                            <span class="diagnostic-number" aria-hidden="false"><?php echo esc_html($valueDPE); ?><abbr class="hidden" title="<?php esc_html_e('Primary Energy Unit', 'wpdpeges'); ?>"><?php esc_html_e('KWhep / m².year', 'wpdpeges'); ?></abbr></span>
+                            <span class="diagnostic-number" aria-hidden="false"><?php echo esc_html($valueDPE); ?><abbr class="hidden" title="<?php esc_html_e('Primary Energy Unit', 'wpdpeges'); ?>"><?php esc_html_e('kWhEP/m².year', 'wpdpeges'); ?></abbr></span>
                         </span>
                     </div>
                     <span><?php esc_html_e('High energy housing', 'wpdpeges'); ?></span>
@@ -74,34 +77,37 @@ if( $displayInline ) {
     <?php 
     // GES
     if ( $displayGES ):
+        $classBlank = '';
         if( $notSubject ):
             $classBlank = ' dpeges-not-subject-active';
-        elseif( empty($valueGES) ):
+        elseif( '' === $valueGES || null === $valueGES ):
             $classBlank = ' ges-blank-active';
         endif;
         $lettre_ges = '';
-        if ($valueGES == 'A'): $lettre_ges = 'A';
-        elseif($valueGES == 'B'): $lettre_ges = 'B';
-        elseif($valueGES == 'C'): $lettre_ges = 'C';
-        elseif($valueGES == 'D'): $lettre_ges = 'D';
-        elseif($valueGES == 'E'): $lettre_ges = 'E';
-        elseif($valueGES == 'F'): $lettre_ges = 'F';
-        elseif($valueGES == 'G'): $lettre_ges = 'G';
-        elseif($valueGES <= 5): $lettre_ges = 'A';
-        elseif($valueGES <= 10): $lettre_ges = 'B';
-        elseif($valueGES <= 20): $lettre_ges = 'C';
-        elseif($valueGES <= 35): $lettre_ges = 'D';
-        elseif($valueGES <= 55): $lettre_ges = 'E';
-        elseif($valueGES <= 80): $lettre_ges = 'F';
-        elseif($valueGES > 80): $lettre_ges = 'G';
-    endif;
+        if ( is_numeric( $valueGES ) ):
+            if($valueGES <= 5): $lettre_ges = 'A';
+            elseif($valueGES <= 10): $lettre_ges = 'B';
+            elseif($valueGES <= 20): $lettre_ges = 'C';
+            elseif($valueGES <= 35): $lettre_ges = 'D';
+            elseif($valueGES <= 55): $lettre_ges = 'E';
+            elseif($valueGES <= 80): $lettre_ges = 'F';
+            else: $lettre_ges = 'G';
+            endif;
+        elseif ( is_string( $valueGES ) && preg_match( '/^[A-G]$/', $valueGES ) ):
+            $lettre_ges = $valueGES;
+        endif;
     ?>
-    <div class="ges<?php echo esc_html($classSC.$classBlank); ?>">
-        <span class="title"><?php esc_html_e('Emission of greenhouse gases', 'wpdpeges'); ?></span>
+    <div class="ges<?php echo esc_attr($classSC.$classBlank); ?>">
+        <span class="ges-title"><?php esc_html_e('Emission of greenhouse gases', 'wpdpeges'); ?></span>
+        <?php
+        if ( ! $notSubject && '' !== $valueGES && null !== $valueGES ) {
+            echo wpdpeges_sr_measure( $lettre_ges, $valueGES, __( 'kg CO2eq/m².year', 'wpdpeges' ) );
+        }
+        ?>
         <figure class="emission emission-ges">
             <figcaption class="emission-title hidden"><?php esc_html_e('Emission of greenhouse gases', 'wpdpeges'); ?></figcaption>
             <div class="emission-container " aria-hidden="true">
-                <div class="emission-legend"><span><?php esc_html_e('Low GHG emissions', 'wpdpeges'); ?></span> <span><abbr title="<?php esc_html_e('Quantity of greenhouse gas emissions', 'wpdpeges'); ?>"><?php esc_html_e('KgeqCO2 / m².year', 'wpdpeges'); ?></abbr></span></div>
+                <div class="emission-legend"><span><?php esc_html_e('Low GHG emissions', 'wpdpeges'); ?></span> <span><abbr title="<?php esc_html_e('Quantity of greenhouse gas emissions', 'wpdpeges'); ?>"><?php esc_html_e('kg CO2eq/m².year', 'wpdpeges'); ?></abbr></span></div>
                 <div class="emission-diagram">
                     <div class="emission-line line-a"><span class="emission-value"><?php esc_html_e('≤ 5', 'wpdpeges'); ?></span><span class="emission-letter letter-a">A</span></div>
                     <div class="emission-line line-b"><span class="emission-value"><?php esc_html_e('6 to 10', 'wpdpeges'); ?></span><span class="emission-letter letter-b">B</span></div>
@@ -114,7 +120,7 @@ if( $displayInline ) {
                 <div class="emission-scale">
                     <span class="emission-number-container number<?php echo esc_html($lettre_ges); ?>">
                         <span class="emission-number" aria-hidden="false"><?php echo esc_html($valueGES); ?>
-                            <abbr title="<?php esc_html_e('Quantity of greenhouse gas emissions', 'wpdpeges'); ?>" class="hidden"><?php esc_html_e('KgeqCO2 / m².year', 'wpdpeges'); ?></abbr>
+                            <abbr title="<?php esc_html_e('Quantity of greenhouse gas emissions', 'wpdpeges'); ?>" class="hidden"><?php esc_html_e('kg CO2eq/m².year', 'wpdpeges'); ?></abbr>
                         </span>
                     </span>
                 </div>

@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: WP DPE-GES 1.5\n"
+"Project-Id-Version: WP DPE-GES 1.9.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-dpe-ges\n"
 "POT-Creation-Date: 2024-09-28T07:49:54+00:00\n"
 "PO-Revision-Date: 2024-09-28 09:52+0200\n"
@@ -330,6 +330,75 @@ msgstr "> 450"
 #: build/index.js:724 src/preview.js:95 build/index.js:403
 msgid "> 80"
 msgstr "> 80"
+
+msgid "Since 1 January 2026 the electricity conversion factor is 1.9 instead of 2.3. The A to G thresholds are unchanged. Enter the primary energy shown on the DPE, or on the ADEME certificate when the label was updated. A home of 40 m² or less stays on the standard scale unless you pass its reference surface."
+msgstr "Depuis le 1er janvier 2026, le facteur de conversion de l'électricité est de 1,9 au lieu de 2,3. Les seuils A à G ne changent pas. Saisissez l'énergie primaire indiquée sur le DPE, ou sur l'attestation ADEME si l'étiquette a été mise à jour. Un logement de 40 m² ou moins reste sur le barème standard tant que sa surface de référence n'est pas renseignée."
+
+msgid "DPE/GES : same values from custom fields"
+msgstr "DPE/GES : mêmes valeurs via des champs personnalisés"
+
+msgid "DPE/GES : annual energy cost range"
+msgstr "DPE/GES : fourchette des dépenses annuelles"
+
+msgid "DPE/GES : energy costs from custom fields"
+msgstr "DPE/GES : dépenses via des champs personnalisés"
+
+msgid "Property and energy costs"
+msgstr "Bien et dépenses d'énergie"
+
+msgid "Below 40 m², enter the reference surface. At 800 m or more in zones H1b, H1c or H2d, enter the altitude and the climate zone. Enter the primary energy already shown on the DPE or on the ADEME certificate."
+msgstr "En dessous de 40 m², indiquez la surface de référence. À partir de 800 m en zone H1b, H1c ou H2d, indiquez l'altitude et la zone climatique. Saisissez l'énergie primaire déjà indiquée sur le DPE ou sur l'attestation ADEME."
+
+msgid "Reference surface (m²)"
+msgstr "Surface de référence (m²)"
+
+msgid "Altitude (m)"
+msgstr "Altitude (m)"
+
+msgid "Climate zone"
+msgstr "Zone climatique"
+
+msgid "Diagnostic date"
+msgstr "Date du diagnostic"
+
+msgid "YYYY-MM-DD or DD/MM/YYYY. A date before 1 July 2021 uses the previous scale."
+msgstr "AAAA-MM-JJ ou JJ/MM/AAAA. Une date antérieure au 1er juillet 2021 utilise l'ancien barème."
+
+msgid "Minimum annual energy cost (€)"
+msgstr "Dépense annuelle minimale (€)"
+
+msgid "Maximum annual energy cost (€)"
+msgstr "Dépense annuelle maximale (€)"
+
+msgid "Energy price reference year"
+msgstr "Année de référence des prix de l'énergie"
+
+msgid "Preview unavailable."
+msgstr "Aperçu indisponible."
+
+msgid "Class %1$s, %2$s %3$s"
+msgstr "Classe %1$s, %2$s %3$s"
+
+msgid "kWh/m².year"
+msgstr "kWh/m².an"
+
+msgid "kWhEP/m².year"
+msgstr "kWhEP/m².an"
+
+msgid "kg CO2eq/m².year"
+msgstr "kg CO2eq/m².an"
+
+msgid "Georisques information"
+msgstr "Information Géorisques"
+
+msgid "Shows the mandatory listing sentence with the link to georisques.gouv.fr."
+msgstr "Affiche la mention obligatoire des annonces, avec le lien vers georisques.gouv.fr."
+
+msgid "DPE/GES : diagnostic date from a custom field"
+msgstr "DPE/GES : date du diagnostic depuis un champ personnalisé"
+
+msgid "DPE/GES : Georisques information"
+msgstr "DPE/GES : information Géorisques"
 
 #: block.json
 msgctxt "block title"

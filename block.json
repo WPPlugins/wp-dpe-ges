@@ -1,7 +1,7 @@
 {
 	"apiVersion": 2,
 	"name": "cgb/wp-dpe-ges",
-	"version": "0.1.0",
+	"version": "1.9.3",
 	"title": "DPE / GES",
 	"category": "widgets",
 	"icon": "tag",
@@ -39,6 +39,38 @@
 		"display_inline": {
 			"type": "boolean",
 			"default": true
+		},
+		"surface": {
+			"type": "string",
+			"default": ""
+		},
+		"altitude": {
+			"type": "string",
+			"default": ""
+		},
+		"zone_climatique": {
+			"type": "string",
+			"default": ""
+		},
+		"date_diagnostic": {
+			"type": "string",
+			"default": ""
+		},
+		"cout_min": {
+			"type": "string",
+			"default": ""
+		},
+		"cout_max": {
+			"type": "string",
+			"default": ""
+		},
+		"annee_reference": {
+			"type": "string",
+			"default": ""
+		},
+		"georisques": {
+			"type": "boolean",
+			"default": false
 		}
 	}
 }

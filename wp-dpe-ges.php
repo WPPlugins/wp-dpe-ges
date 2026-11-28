@@ -4,7 +4,7 @@
  * Description:       Display the DPE and GES labels of a property.
  * Requires at least: 5.8
  * Requires PHP:      7.0
- * Version:           1.8
+ * Version:           1.9.3
  * Author:            Sébastien Renaudeau
  * Author URI: 		  https://www.renaudeau.fr
  * License:           GPL-2.0-or-later
@@ -26,8 +26,17 @@ if ( ! defined( 'WPDPEGES_PLUGIN_FILE' ) ) {
  * @see https://developer.wordpress.org/block-editor/tutorials/block-tutorial/writing-your-first-block-type/
  */
 function create_block_wp_dpe_ges_block_init() {
-    register_block_type( __DIR__ );
-    wp_set_script_translations( 'cgb-wp-dpe-ges-editor-script', 'wpdpeges', plugin_dir_path( WPDPEGES_PLUGIN_FILE ) . 'languages');
+    register_block_type(
+        __DIR__,
+        array(
+            'render_callback' => 'wpdpeges_render_block',
+        )
+    );
+    $handle = 'cgb-wp-dpe-ges-editor-script';
+    if ( isset( $GLOBALS['wp_scripts']->registered[ $handle ] ) ) {
+        $GLOBALS['wp_scripts']->registered[ $handle ]->deps[] = 'wp-server-side-render';
+    }
+    wp_set_script_translations( $handle, 'wpdpeges', plugin_dir_path( WPDPEGES_PLUGIN_FILE ) . 'languages' );
 }
 add_action( 'init', 'create_block_wp_dpe_ges_block_init' );
 /**
